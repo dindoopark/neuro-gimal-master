@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>신경계 감염성질환 — 시험대비 정리</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>신경계 감염성질환 — 병태생리·진단·치료</h1>
+    <span class="sub">2026.05.13 · 신경계 5주차 · 김준순 교수 &nbsp;|&nbsp; 강의안 + 전사 통합</span>
+  </div>
+  <div class="controls">
+    <input id="search" placeholder="🔎 검색 (예: Listeria, HSV, 크립토코쿠스, ampicillin)…">
+    <button class="btn" onclick="toggleAll(true)">＋ 모두 펴기</button>
+    <button class="btn" onclick="toggleAll(false)">－ 모두 접기</button>
+    <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="home" href="index.html">← 전체 목록</a>
+
+  <nav class="toc"><b>목차</b>
+    <ol>
+      <li><a href="#s0">한눈에 보기 · 출제</a></li>
+      <li><a href="#s1">CSF 감별</a></li>
+      <li><a href="#s2">⭐세균성 뇌수막염</a></li>
+      <li><a href="#s3">⭐바이러스 수막염/뇌염</a></li>
+      <li><a href="#s4">⭐진균(크립토코쿠스)</a></li>
+      <li><a href="#s5">⭐결핵성</a></li>
+      <li><a href="#s6">뇌농양</a></li>
+      <li><a href="#quiz">오답·헷갈림 노트</a></li>
+    </ol>
+  </nav>
+
+  <section class="card exam" data-search>
+    <h2><span class="num">🎯</span>이 강의 출제 (5문항 — 주관식 2개)</h2>
+    <ul>
+      <li><b>Q11 (주관식)</b> 슬라이드 7 — 세균성 뇌수막염 <b>가장 특이한 원인균</b> → <a href="#s2">§2</a></li>
+      <li><b>Q12 (객관식)</b> 슬라이드 8 — empirical 치료 중 <b>특정 대상 항생제</b> → <a href="#s2">§2</a></li>
+      <li><b>Q13 (객관식)</b> 슬라이드 13 — <b>병변 위치별 원인 바이러스</b> → <a href="#s3">§3</a></li>
+      <li><b>Q14 (객관식)</b> 슬라이드 45·47·49 — <b>결핵균 뇌감염</b> 치료/후유증 → <a href="#s5">§5</a></li>
+      <li><b>Q15 (주관식)</b> 슬라이드 39 — <b>크립토코쿠스 뇌수막염</b> 약물치료 → <a href="#s4">§4</a></li>
+    </ul>
+  </section>
+
+  <section class="card snapshot" id="s0" data-search>
+    <h2><span class="num">★</span>한눈에 보기</h2>
+    <ul>
+      <li><span class="t">분류</span> — 세균성/바이러스성/진균성/결핵성 수막염 + 뇌염 + 뇌농양</li>
+      <li><span class="t">진단 기초</span> — <b>CSF 분석</b>(세포·단백·당)이 핵심. 요추천자 1시간 전 혈당 측정</li>
+      <li><span class="t">응급</span> — <b>세균성 수막염 = 신경학적 응급</b>, 의심 즉시 경험적 항생제 시작(지연 시 예후 악화)</li>
+      <li><span class="t">핵심 짝</span> — 측두엽=HSV / Listeria=고령·면역저하 / 크립토코쿠스=AmphoB+flucytosine</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s1" data-search>
+    <h2><span class="num">1</span>CSF 감별 (기초)</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>구분</th><th>세포</th><th>단백</th><th>당(glucose)</th></tr></thead>
+      <tbody>
+        <tr><td><b>세균성</b></td><td>↑↑ 호중구(PMN)</td><td>↑↑</td><td><b>↓↓ 감소</b></td></tr>
+        <tr><td><b>바이러스성</b></td><td>↑ 림프구</td><td>↑(경도)</td><td>정상</td></tr>
+        <tr><td><b>결핵·진균</b></td><td>↑ 림프구</td><td>↑↑</td><td><b>↓ 감소</b></td></tr>
+      </tbody>
+    </table></div>
+    <div class="box tip">세균성에서 당이 낮은 이유: 포도당 수송체 영향 + 백혈구·세균의 당 소비. 단백 상승 정도 = BBB 개방 정도. <b>바이러스 뇌수막염은 초기에 호중구→나중에 림프구</b>로 전환될 수 있음.</div>
+  </section>
+
+  <section class="card" id="s2" data-search>
+    <h2><span class="num">2</span>⭐ 세균성 뇌수막염 <span class="tag">Q11·Q12</span></h2>
+    <ul>
+      <li>4대 증상: <b>발열·두통·경부강직·의식변화</b>. 45%가 4가지 모두, 95%가 2가지 이상. 보통 2~3일에 걸쳐 발병(수막구균은 24h 내 급성). 혈액배양 70% 양성</li>
+    </ul>
+    <h3>원인균 (슬라이드 7) — "가장 특이한 것" 주관식</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>원인균</th><th>특징</th></tr></thead>
+      <tbody>
+        <tr><td><b>S. pneumoniae</b></td><td>성인에서 <b>가장 흔함</b></td></tr>
+        <tr><td>N. meningitidis</td><td><b>점상출혈성 발진(purpuric rash)</b> 동반</td></tr>
+        <tr><td>H. influenzae</td><td>과거 소아(3개월~6세)에서 흔함</td></tr>
+        <tr><td>Staph/그람음성</td><td>수술·외상 관련</td></tr>
+        <tr><td><b>⭐ L. monocytogenes</b></td><td><b>면역저하·65세 이상·알코올 사용</b>에서 특징적</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box warn">
+      <span class="label">🎯 Q11 답</span> 가장 "특이한" 균 = <b>Listeria monocytogenes</b> (특정 대상: 고령·면역저하·알코올).
+    </div>
+    <h3>치료 (슬라이드 8·9)</h3>
+    <ul>
+      <li>의심 즉시 <b>경험적 항생제</b>(지연 금물)</li>
+      <li><b>🎯 Q12:</b> 특정 대상(<b>고령·면역저하 등 Listeria 위험군</b>)에는 <b>ampicillin 추가</b>(표준 cephalosporin+vancomycin에 더함)</li>
+      <li><b>Dexamethasone</b>: 첫 항생제 전/함께 투여 — 단 <b>폐렴구균(streptococcal) 수막염에서만 이득</b></li>
+    </ul>
+  </section>
+
+  <section class="card" id="s3" data-search>
+    <h2><span class="num">3</span>⭐ 바이러스 수막염 / 뇌염 <span class="tag">Q13</span></h2>
+    <h3>병변 위치별 원인 바이러스 (슬라이드 13) — 객관식 핵심</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>위치</th><th>바이러스</th></tr></thead>
+      <tbody>
+        <tr><td><b>측두엽(temporal)</b></td><td><b>HSV</b>, VZV, HHV-6</td></tr>
+        <tr><td>심부 회백질(기저핵/시상)</td><td>JEV(일본뇌염), WNV, 호흡기 바이러스</td></tr>
+        <tr><td>뇌간</td><td>Enterovirus, JEV, WNV, Listeria</td></tr>
+        <tr><td>전두엽(frontal)</td><td>HSV</td></tr>
+        <tr><td>소뇌</td><td>VZV, WNV, Mycoplasma</td></tr>
+      </tbody>
+    </table></div>
+    <h3>HSV 뇌염 (가장 중요)</h3>
+    <ul>
+      <li>90%↑가 HSV-1. <b>측두엽·변연계(mesiotemporal·안와전두·섬) T2 고신호</b>, 초기 편측(자가면역뇌염은 대칭적 경향)</li>
+      <li>진단: <span class="key">CSF HSV PCR</span>(민감도 96%, 특이도 99%) — 초기 위음성 가능 → 의심되면 추적검사</li>
+      <li>치료: <b>IV acyclovir 10mg/kg q8h, 총 14~21일</b>. 무치료 사망률 ~70% → acyclovir로 ~20%로 감소. <b>치료 지연이 나쁜 예후 인자</b></li>
+      <li>주의: HSV 뇌염 후 <b>anti-NMDA-R 자가면역뇌염</b>이 속발할 수 있음(행동장애 재발 시 의심)</li>
+    </ul>
+    <ul>
+      <li>일본뇌염(JEV): 동남아 최다, 가면양 얼굴·진전·강직, 사망률 ~20%. 진단 <b>바이러스 특이 IgM</b>(PCR보다 우선). 특이치료 없음 → 지지(경련·흡인성폐렴·욕창 관리)</li>
+      <li>VZV: 발진이 1/3에서 없을 수 있음, 혈관병증(vasculopathy)으로 뇌졸중 유발</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s4" data-search>
+    <h2><span class="num">4</span>⭐ 진균 — 크립토코쿠스 뇌수막염 <span class="tag">Q15 주관식</span></h2>
+    <ul>
+      <li>진균성 수막염 <b>가장 흔한 원인</b>. 대부분 면역저하(단 20%는 면역정상). 진단: <b>CSF cryptococcal antigen(가장 민감)</b> + 배양</li>
+    </ul>
+    <div class="box warn">
+      <span class="label">🎯 Q15 주관식 — 3단계 약물치료 (꼭 암기!)</span>
+      ① <b>유도(induction):</b> Amphotericin B + <b>Flucytosine</b>, 2주<br>
+      ② <b>공고(consolidation):</b> Fluconazole 400~800mg/일, 8주<br>
+      ③ <b>유지(maintenance):</b> Fluconazole 200~400mg/일, 1년
+    </div>
+  </section>
+
+  <section class="card" id="s5" data-search>
+    <h2><span class="num">5</span>⭐ 결핵성 뇌수막염 <span class="tag">Q14</span></h2>
+    <ul>
+      <li>사망률 ~23%, 신경학적 후유증 ~29%, 인지장애 10~55%. 진단이 매우 어려움</li>
+      <li>MRI: 결핵종(tuberculoma), 연수막 조영증강, 경색, 수두증. CSF: 항산균 도말·배양(gold standard, 6주 소요)·PCR(Xpert), <b>IGRA(ESAT-6·CFP-10 항원으로 IFN-γ)</b></li>
+    </ul>
+    <div class="box tip">
+      <span class="label">🎯 Q14 치료 (2단계)</span>
+      ① <b>집중기:</b> Rifampicin·Isoniazid·Pyrazinamide·Ethambutol(RIPE) <b>2개월</b><br>
+      ② <b>유지기:</b> Rifampicin·Isoniazid <b>7~10개월</b> (총 9~12개월)<br>
+      + <b>스테로이드(6~8주 감량)</b> 병용 → 사망·중증장애·재발 감소
+    </div>
+  </section>
+
+  <section class="card" id="s6" data-search>
+    <h2><span class="num">6</span>뇌농양 (Brain abscess)</h2>
+    <ul>
+      <li>유발: HIV, 면역억제제, 관통상·선천성 심질환(우→좌 션트), 이성(otogenic)·외상·수술 관련</li>
+      <li>진단: <b>MRI</b>(요추천자는 탈출 위험으로 제한적). 대부분 <b>다균성</b> → 호기·혐기 모두 커버, IV 항생제 6~8주</li>
+      <li>수술: 크거나 mass effect·뇌실 인접·후두와 → 정위적 흡인/절제</li>
+    </ul>
+  </section>
+
+  <section class="card quiz" id="quiz" data-search>
+    <h2><span class="num">？</span>오답·헷갈림 노트 <span class="tag">클릭하면 답 공개</span></h2>
+
+    <details><summary>세균성 뇌수막염에서 "가장 특이한" 원인균은?</summary>
+      <div class="ans"><b>Listeria monocytogenes</b> — 고령(&gt;65)·면역저하·알코올 사용자에서 특징적. (가장 흔한 건 S. pneumoniae)</div></details>
+
+    <details><summary>Listeria 위험군에 추가하는 경험적 항생제는?</summary>
+      <div class="ans"><b>Ampicillin</b> (표준 cephalosporin+vancomycin에 추가).</div></details>
+
+    <details><summary>세균성 수막염에서 dexamethasone은 모든 균에 도움이 되나?</summary>
+      <div class="ans">❌ <b>폐렴구균(streptococcal)</b>에서만 이득. 첫 항생제 전/함께 투여.</div></details>
+
+    <details><summary>측두엽을 침범하는 대표 뇌염 바이러스는?</summary>
+      <div class="ans"><b>HSV</b>(+VZV, HHV-6). 일본뇌염(JEV)/WNV는 심부 회백질(기저핵·시상).</div></details>
+
+    <details><summary>HSV 뇌염 진단의 표준검사와 치료는?</summary>
+      <div class="ans">진단 <b>CSF HSV PCR</b>(초기 위음성 가능). 치료 <b>IV acyclovir 14~21일</b>. 치료 지연이 예후 악화 인자.</div></details>
+
+    <details><summary>크립토코쿠스 뇌수막염 가장 민감한 진단 검사는?</summary>
+      <div class="ans"><b>CSF cryptococcal antigen</b>. 치료는 AmphoB+flucytosine(유도)→fluconazole(공고·유지).</div></details>
+
+    <details><summary>결핵성 수막염 치료에서 스테로이드를 함께 쓰나?</summary>
+      <div class="ans">✅ <b>스테로이드(6~8주 감량) 병용</b> → 사망·중증장애·재발 감소. 항결핵제는 RIPE 2개월 + RH 7~10개월.</div></details>
+
+    <details><summary>JEV(일본뇌염) 진단은 PCR인가?</summary>
+      <div class="ans">❌ 신경증상 발현 시점엔 CSF/혈중 바이러스가 사라져 <b>바이러스 특이 IgM 항체</b>가 우선. 특이치료 없이 지지요법.</div></details>
+  </section>
+
+  <footer>신경계 감염성질환 시험대비 · 김준순 교수(2026.05.13) · 강의안 + 전사 기반 · 학습 보조용</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

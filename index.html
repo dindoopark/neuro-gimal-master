@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>기말 시험대비 — 신경계 · 약리학</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .lec{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;transition:.15s}
+  .lec:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(37,99,235,.1);transform:translateY(-2px)}
+  .lec .wk{font-size:12px;color:var(--muted)}
+  .lec .ti{font-size:16px;font-weight:700;margin:4px 0 2px;color:var(--ink)}
+  .lec .prof{font-size:13px;color:var(--muted)}
+  .lec.soon{opacity:.5;pointer-events:none}
+  .lec.soon .ti::after{content:" · 제작중";color:var(--warn);font-size:12px}
+  .subj{font-size:15px;color:var(--accent);font-weight:700;margin:26px 0 10px;letter-spacing:.02em}
+</style>
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>📚 기말 시험대비 자료</h1>
+    <span class="sub">신경계 + 약리학 · 강의 전사 + 강의안 통합 정리</span>
+  </div>
+</header>
+<div class="wrap">
+
+  <div class="subj">🧠 신경계</div>
+  <div class="grid">
+    <a class="lec" href="01_신경계_Stroke_TIA.html"><div class="wk">2026.04.15 · 1주차</div><div class="ti">Stroke · TIA</div><div class="prof">김태정 교수 — 병태생리·진단·치료</div></a>
+    <a class="lec" href="02_신경계_두부척수손상.html"><div class="wk">2026.04.22 · 2주차</div><div class="ti">두부·척수손상</div><div class="prof">하은진 교수</div></a>
+    <a class="lec" href="03_신경계_자가면역질환.html"><div class="wk">2026.04.29 · 3주차</div><div class="ti">자가면역질환</div><div class="prof">김준순 교수</div></a>
+    <a class="lec" href="뇌전증_시험대비_샘플.html"><div class="wk">2026.05.06 · 4주차</div><div class="ti">뇌전증</div><div class="prof">정기영 교수</div></a>
+    <a class="lec" href="05_신경계_감염성질환.html"><div class="wk">2026.05.13 · 5주차</div><div class="ti">신경계 감염성질환</div><div class="prof">김준순 교수</div></a>
+    <a class="lec" href="06_신경계_특수치료.html"><div class="wk">2026.05.20 · 6주차</div><div class="ti">신경계 특수치료</div><div class="prof">하은진 교수</div></a>
+    <a class="lec" href="07_신경계_뇌종양.html"><div class="wk">2026.05.27 · 7주차</div><div class="ti">Brain Tumors (뇌종양)</div><div class="prof">김재용 교수</div></a>
+    <a class="lec" href="00_신경계_기말고사_찝어주기.html"><div class="wk">⭐ 기말 직전</div><div class="ti">🎯 기말고사 찝어주기</div><div class="prof">24문제 출제 포인트 + 슬라이드 번호</div></a>
+  </div>
+
+  <div class="subj">💊 약리학</div>
+  <div class="grid">
+    <a class="lec" href="09_약리학_항균제.html"><div class="wk">2026.04.29 · 9주차</div><div class="ti">항균제 치료 원칙</div><div class="prof">최평균 교수</div></a>
+    <a class="lec" href="10_약리학_항암제1_세포독성.html"><div class="wk">2026.05.06 · 10주차</div><div class="ti">항암제 I — 세포독성</div><div class="prof">전보민 교수</div></a>
+    <a class="lec" href="11_약리학_항암제2_표적면역.html"><div class="wk">2026.05.13 · 11주차</div><div class="ti">항암제 II — 표적·면역</div><div class="prof">전민지 교수</div></a>
+    <a class="lec" href="12_약리학_중추신경계약물1.html"><div class="wk">2026.05.20 · 12주차</div><div class="ti">중추신경계 약물 I</div><div class="prof">전보민 교수</div></a>
+    <a class="lec" href="13_약리학_중추신경계약물2_항정신항우울.html"><div class="wk">2026.05.27 · 13주차</div><div class="ti">중추신경계 약물 II — 항정신·항우울</div><div class="prof">장선주 교수</div></a>
+  </div>
+
+  <footer>강의 전사(Whisper large-v3) + 강의안(PDF) 통합 · 학습 보조용</footer>
+</div>
+</body>
+</html>

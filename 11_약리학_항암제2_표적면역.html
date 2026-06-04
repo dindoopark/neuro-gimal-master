@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>항암제 II (표적·면역) — 시험대비 정리</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>항암제 II — 표적치료 · 면역항암치료</h1>
+    <span class="sub">2026.05.13 · 약리학 11주차 · 전민지 교수 &nbsp;|&nbsp; 강의안 + 전사 통합</span>
+  </div>
+  <div class="controls">
+    <input id="search" placeholder="🔎 검색 (예: imatinib, rituximab, PD-1, CRS, CAR-T)…">
+    <button class="btn" onclick="toggleAll(true)">＋ 모두 펴기</button>
+    <button class="btn" onclick="toggleAll(false)">－ 모두 접기</button>
+    <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="home" href="index.html">← 전체 목록</a>
+
+  <nav class="toc"><b>목차</b>
+    <ol>
+      <li><a href="#s0">한눈에 보기</a></li>
+      <li><a href="#s1">표적 — 소분자 TKI</a></li>
+      <li><a href="#s2">표적 — 단클론항체·ADC</a></li>
+      <li><a href="#s3">면역 — 관문억제제·irAE</a></li>
+      <li><a href="#s4">면역 — BiTE·CAR-T</a></li>
+      <li><a href="#quiz">오답·헷갈림 노트</a></li>
+    </ol>
+  </nav>
+
+  <section class="card snapshot" id="s0" data-search>
+    <h2><span class="num">★</span>한눈에 보기 — 항암제 3 범주</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>범주</th><th>표적</th><th>대표약</th></tr></thead>
+      <tbody>
+        <tr><td><b>세포독성</b></td><td>빠르게 분열하는 세포</td><td>doxorubicin, cisplatin, MTX, vincristine</td></tr>
+        <tr><td><b>표적치료</b></td><td>성장에 필요한 특정 단백/경로</td><td>TKI(imatinib·osimertinib), 단클론항체(rituximab), ADC(brentuximab)</td></tr>
+        <tr><td><b>면역치료</b></td><td>면역계를 이용</td><td>PD-1/L1 억제제(pembrolizumab), BiTE(blinatumomab), CAR-T(tisagenlecleucel)</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box tip">표적치료 근거 = <b>Oncogene addiction</b>(특정 1~2개 신호경로 의존) → 그 경로 차단으로 억제.</div>
+  </section>
+
+  <section class="card" id="s1" data-search>
+    <h2><span class="num">1</span>표적치료 — 소분자 단백질인산화효소 억제제(TKI)</h2>
+    <ul>
+      <li>Protein kinase = ATP의 인산기를 단백질에 전달 → 하위 신호 활성화. 암에서 자주 비정상 활성</li>
+      <li>대부분 <b>ATP 결합부위 경쟁적 억제</b>. 종류: 티로신키나제(BCR-ABL·EGFR·BTK·JAK), 세린/트레오닌(BRAF·MEK·mTOR), 기타(PI3K·CDK4/6)</li>
+    </ul>
+    <div class="box warn">
+      <span class="label">⭐ Imatinib — 최초로 승인된 항암 TKI</span>
+      <b>만성골수성백혈병(CML)</b>의 <b>BCR-ABL 융합(필라델피아 염색체, t(9;22))</b> → ABL 키나제 지속활성 → 백혈병세포 증식. Imatinib이 <b>BCR-ABL의 ATP 결합부위</b>를 억제 → CML을 만성·관리가능 질환으로 전환.
+    </div>
+    <ul><li>내성: 약물농도↓(efflux), 우회신호 활성, <b>gatekeeper 돌연변이(on-target)</b> → 차세대 TKI 개발</li></ul>
+  </section>
+
+  <section class="card" id="s2" data-search>
+    <h2><span class="num">2</span>표적치료 — 단클론항체 · 항체약물접합체(ADC)</h2>
+    <div class="box tip">
+      <span class="label">Rituximab (anti-CD20)</span>
+      성숙 B세포 표면 CD20 표적. <b>DLBCL 표준치료 R-CHOP</b>. 부작용: <b>주입반응</b>(첫 주입 24h 내, 용량의존, 반복 시 감소), <b>HBV 재활성화</b>·바이러스 감염.
+    </div>
+    <ul>
+      <li><b>ADC(antibody-drug conjugate):</b> 단클론항체 + linker + 세포독성 payload → 암세포에 선택적 전달</li>
+      <li><b>Brentuximab vedotin:</b> anti-CD30 + 미세소관억제제(MMAE), CD30+ 림프종(PTCL 등)</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s3" data-search>
+    <h2><span class="num">3</span>면역 — 면역관문억제제 & irAE</h2>
+    <ul>
+      <li>T세포 활성화 2신호: <b>신호1(TCR-MHC) + 신호2(CD28-B7 공동자극)</b>. 관문(brake)은 자가면역 방지</li>
+      <li><b>CTLA-4</b>(림프절 priming기, B7 경쟁) → ipilimumab / <b>PD-1·PD-L1</b>(종양미세환경 effector기) → pembrolizumab·nivolumab</li>
+      <li>원리: PD-1/PD-L1 결합 → T세포 무력화(anergy). 항체로 차단 → <b>T세포 재활성화 → 종양 사멸</b></li>
+    </ul>
+    <div class="box warn">
+      <span class="label">⚠️ irAE (면역관련 이상반응) — 자가면역성</span>
+      <b>어느 장기든, 어느 시점이든</b>(치료 종료 후에도) 발생 가능. 중증·생명위협 가능.<br>
+      <b>등급별:</b> G1 대증치료 / <b>G2 ICI 보류 + 스테로이드</b> / <b>G3~4 ICI 영구중단 + 스테로이드</b>(±infliximab·MMF·IVIG)
+    </div>
+  </section>
+
+  <section class="card" id="s4" data-search>
+    <h2><span class="num">4</span>면역 — 이중특이항체(BiTE) & CAR-T</h2>
+    <h3>이중특이항체 (Bispecific, BiTE)</h3>
+    <ul>
+      <li>두 개의 결합부위로 <b>T세포(CD3)와 종양세포를 연결</b>. <b>Blinatumomab</b>(CD19×CD3, B-ALL). off-the-shelf, 외래 가능, CAR-T보다 CRS·ICANS 적음. 단 지속투여 필요(중단 시 재발)</li>
+    </ul>
+    <h3>CAR-T 세포치료</h3>
+    <ul>
+      <li>환자 T세포에 인공수용체 도입 → 종양항원 직접 인식·제거. 표면항원 발현 필요(CD19·BCMA)</li>
+      <li>공동자극 도메인: <b>CD28</b>(빠른증식·짧은지속·CRS/ICANS↑) vs <b>4-1BB</b>(느린증식·긴지속·CRS/ICANS↓)</li>
+      <li>과정: apheresis → 림프구제거(lymphodepletion) → bridging → CAR-T 주입 → 입원(급성독성 관리)</li>
+    </ul>
+    <div class="box warn">
+      <span class="label">⚠️ CAR-T 주요 독성</span>
+      <b>CRS(사이토카인방출증후군):</b> CAR-T 활성·증식으로 염증성 사이토카인↑ → <b>다발장기부전</b>(발열·빈맥·저혈압·저산소).<br>
+      <b>ICANS(신경독성):</b> BBB 통과 사이토카인 → 신경증상.<br>
+      <b>감염:</b> 세포감소증(초기 호중구감소→세균·진균), 중장기 <b>저감마글로불린혈증</b>(→ IVIG 보충), PCP 예방.
+    </div>
+  </section>
+
+  <section class="card quiz" id="quiz" data-search>
+    <h2><span class="num">？</span>오답·헷갈림 노트 <span class="tag">클릭하면 답 공개</span></h2>
+
+    <details><summary>Imatinib의 표적과 적응증은?</summary>
+      <div class="ans"><b>BCR-ABL(필라델피아 염색체 t(9;22))</b>, <b>만성골수성백혈병(CML)</b>. 최초 승인된 항암 TKI.</div></details>
+
+    <details><summary>Rituximab 투여 전 반드시 확인할 것은?</summary>
+      <div class="ans"><b>B형간염(HBV 재활성화 위험)</b>. anti-CD20, DLBCL의 R-CHOP. 주입반응도 흔함.</div></details>
+
+    <details><summary>면역관문 CTLA-4와 PD-1의 작용 위치 차이는?</summary>
+      <div class="ans"><b>CTLA-4</b>=림프절 priming기(B7 경쟁). <b>PD-1/PD-L1</b>=종양미세환경 effector기. 둘 다 T세포 brake 해제.</div></details>
+
+    <details><summary>irAE가 ICI 종료 후에도 생길 수 있나?</summary>
+      <div class="ans">✅ <b>어느 시점이든(치료 종료 후 포함), 어느 장기든</b> 발생 가능. G2 보류+스테로이드, G3~4 영구중단+스테로이드.</div></details>
+
+    <details><summary>CAR-T의 CRS와 ICANS의 차이는?</summary>
+      <div class="ans"><b>CRS</b>=사이토카인 방출로 다발장기부전(발열·저혈압·저산소). <b>ICANS</b>=BBB 통과 사이토카인에 의한 신경독성.</div></details>
+
+    <details><summary>CAR-T 공동자극 도메인 CD28 vs 4-1BB?</summary>
+      <div class="ans"><b>CD28</b>=빠른 증식·짧은 지속·CRS/ICANS 많음. <b>4-1BB</b>=느린 증식·긴 지속·CRS/ICANS 적음.</div></details>
+
+    <details><summary>BiTE(blinatumomab)와 CAR-T의 차이 한 가지는?</summary>
+      <div class="ans">BiTE는 <b>off-the-shelf·지속투여 필요</b>(중단 시 재발), CRS/ICANS 적음. CAR-T는 1회 주입(제조 필요), 독성 큼.</div></details>
+
+    <details><summary>CAR-T 후 장기 감염 위험을 높이는 면역이상은?</summary>
+      <div class="ans"><b>저감마글로불린혈증</b>(B세포 무형성) → IVIG 보충, PCP 예방. 초기엔 호중구감소로 세균·진균 감염.</div></details>
+  </section>
+
+  <footer>항암제 II (표적·면역) 시험대비 · 전민지 교수(2026.05.13) · 강의안 + 전사 기반 · 학습 보조용</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

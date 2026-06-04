@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>항암제 I (세포독성) — 시험대비 정리</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>항암제 I — 세포독성 항암제</h1>
+    <span class="sub">2026.05.06 · 약리학 10주차 · 전보민 교수 &nbsp;|&nbsp; 강의안 + 전사 통합</span>
+  </div>
+  <div class="controls">
+    <input id="search" placeholder="🔎 검색 (예: MESNA, 심독성, vincristine, 수족증후군)…">
+    <button class="btn" onclick="toggleAll(true)">＋ 모두 펴기</button>
+    <button class="btn" onclick="toggleAll(false)">－ 모두 접기</button>
+    <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="home" href="index.html">← 전체 목록</a>
+
+  <nav class="toc"><b>목차</b>
+    <ol>
+      <li><a href="#s0">한눈에 보기</a></li>
+      <li><a href="#s1">항암요법 목적·세포주기</a></li>
+      <li><a href="#s2">세포독성 5분류</a></li>
+      <li><a href="#s3">⭐시그니처 독성(암기)</a></li>
+      <li><a href="#s4">호르몬·표적치료</a></li>
+      <li><a href="#quiz">오답·헷갈림 노트</a></li>
+    </ol>
+  </nav>
+
+  <section class="card snapshot" id="s0" data-search>
+    <h2><span class="num">★</span>한눈에 보기</h2>
+    <ul>
+      <li><span class="t">목적</span> — Curative / Adjuvant(보조) / Neoadjuvant(선행) / Palliative(완화) / Maintenance</li>
+      <li><span class="t">공통 독성</span> — 대부분 <b>골수억제(용량제한독성, DLT)</b> + 오심·구토·구내염·탈모. <b>예외: bleomycin(폐섬유화)·vincristine</b></li>
+      <li><span class="t">치료지수 좁음</span> — 빠르게 분열하는 정상세포 손상. BBB 통과 가능: <b>carmustine·lomustine</b></li>
+      <li><span class="t">시험 핵심</span> — 약물별 <b>특징적 독성(signature toxicity)</b>이 최다 출제 포인트 → §3</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s1" data-search>
+    <h2><span class="num">1</span>항암요법 목적 & 세포주기</h2>
+    <ul>
+      <li>세포주기: <b>G1</b>(단백·효소 합성) → <b>S</b>(DNA 복제) → <b>G2</b>(미세소관 준비) → <b>M</b>(분열) / <b>G0</b>(휴지)</li>
+      <li>Growth fraction = 분열 중 세포(A) / 전체(A+B+C). <b>Gompertzian</b>: 초기 성장분획↑(지수성장)→ 후기 둔화</li>
+      <li>병용화학요법: 작용기전 다르고, 독성 안 겹치고, 교차내성 없는 약 조합 → 최대 효과 + 내성 출현 억제</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s2" data-search>
+    <h2><span class="num">2</span>세포독성 항암제 5분류</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>분류</th><th>기전</th><th>세포주기</th><th>대표 약물</th></tr></thead>
+      <tbody>
+        <tr><td><b>알킬화제</b></td><td>DNA 알킬화·가교 → 복제·전사 방해</td><td>비특이</td><td>cyclophosphamide, ifosfamide, melphalan, <b>carmustine/lomustine</b>, cisplatin·carboplatin·oxaliplatin, busulfan</td></tr>
+        <tr><td><b>항대사제</b></td><td>정상 대사물 유사체로 대치 → 핵산합성 방해</td><td><b>S기</b></td><td>MTX, 6-MP, <b>5-FU</b>·capecitabine, cytarabine, gemcitabine</td></tr>
+        <tr><td><b>항종양항생제</b></td><td>DNA intercalation + free radical</td><td>비특이(<b>bleomycin=G2/M</b>)</td><td><b>doxorubicin(adriamycin)</b>, daunorubicin, bleomycin</td></tr>
+        <tr><td><b>미세소관 억제제</b></td><td>방추사(미세소관) 형성 억제/이상</td><td><b>M기</b></td><td>vincristine·vinblastine, <b>paclitaxel</b>·docetaxel</td></tr>
+        <tr><td><b>효소억제제</b></td><td>topoisomerase 억제 / asparagine 분해</td><td>S·G2 / G1</td><td>irinotecan·topotecan(Topo I), etoposide(Topo II), L-asparaginase</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="card" id="s3" data-search>
+    <h2><span class="num">3</span>⭐ 약물별 시그니처 독성 (꼭 암기!)</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>약물</th><th>특징적 독성 / 포인트</th></tr></thead>
+      <tbody>
+        <tr><td><b>Cyclophosphamide / Ifosfamide</b></td><td><b>출혈성 방광염</b>(대사체 <b>acrolein</b>) → <b>MESNA</b> + 수분공급·잦은 배뇨</td></tr>
+        <tr><td><b>Cisplatin</b></td><td><b>신독성</b>(수분공급 필수)·<b>이독성(이명·청력저하)</b>·말초신경독성·저K/저Mg</td></tr>
+        <tr><td><b>Oxaliplatin</b></td><td><b>말초신경병증(찬 것 노출 시 악화)</b></td></tr>
+        <tr><td><b>Bleomycin · Busulfan · Melphalan</b></td><td><b>폐독성·폐섬유화</b> (bleomycin은 골수억제 거의 없음)</td></tr>
+        <tr><td><b>Doxorubicin(Adriamycin)</b></td><td><b>심장독성</b>(축적성 울혈성심부전, <b>누적 ≤500mg/m²</b>, 투여 전 심초음파) · <b>적색뇨</b> · 혈관외유출 시 조직괴사(손정맥 금지)</td></tr>
+        <tr><td><b>Vincristine</b></td><td><b>말초신경병증·변비·장폐색·요정체</b>(골수억제는 드묾, <b>1일 최대 2mg</b>) · 혈관외유출 조직괴사</td></tr>
+        <tr><td><b>Vinblastine</b></td><td>강력한 <b>골수억제</b></td></tr>
+        <tr><td><b>Paclitaxel</b></td><td><b>과민반응</b>(투여 20분 내, 1·2차 투여 시 90%) → <b>전처치(항히스타민·스테로이드)</b></td></tr>
+        <tr><td><b>Methotrexate(MTX)</b></td><td>고용량 시 신독성 → <b>Leucovorin rescue</b> + <b>소변 알칼리화</b>(pH≥7, sodium bicarbonate), TDM</td></tr>
+        <tr><td><b>5-FU / Capecitabine</b></td><td><b>수족증후군(hand-foot syndrome)</b> → vitamin B6로 완화. capecitabine은 경구 5-FU prodrug</td></tr>
+        <tr><td><b>Cytarabine(Ara-C)</b></td><td><b>소뇌증후군</b>(CNS 신경독성), 결막염(스테로이드 안약 예방)</td></tr>
+        <tr><td><b>L-asparaginase</b></td><td><b>과민반응(DLT)</b>, 췌장염·고혈당·간기능이상</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box warn">
+      <span class="label">⚠️ 혈관외유출(extravasation) 시 조직괴사 — 손등 정맥 주사 금지</span>
+      <b>Doxorubicin, Vincristine, Vinorelbine</b> 등 발포제(vesicant).
+    </div>
+  </section>
+
+  <section class="card" id="s4" data-search>
+    <h2><span class="num">4</span>호르몬·표적 치료 (유방암·전립선암)</h2>
+    <h3>유방암 아형</h3>
+    <ul>
+      <li><b>호르몬수용체(ER/PR) 양성</b> → 항호르몬 치료 / <b>HER2 양성</b> → HER2 차단(trastuzumab)</li>
+    </ul>
+    <div class="tbl"><table>
+      <thead><tr><th>계열</th><th>약물</th><th>포인트</th></tr></thead>
+      <tbody>
+        <tr><td><b>SERM</b></td><td>Tamoxifen</td><td>ER 길항제, ER+ 1선. 부작용 <b>자궁내막암·혈전증</b>, 안면홍조</td></tr>
+        <tr><td><b>Aromatase 억제제</b></td><td>Anastrozole·Letrozole</td><td><b>폐경 후</b>만 효과(안드로겐→에스트로겐 차단). 부작용 <b>골다공증·골절</b></td></tr>
+        <tr><td><b>GnRH 유사체</b></td><td>Leuprolide·Goserelin</td><td>수용체 탈감작 → LH/FSH↓ → 에스트로겐/테스토스테론↓ (폐경전 유방암·전립선암)</td></tr>
+        <tr><td><b>항안드로겐</b></td><td>Flutamide·Enzalutamide</td><td>전립선암, 안드로겐 수용체 차단</td></tr>
+        <tr><td><b>항HER2 단클론항체</b></td><td>Trastuzumab(허셉틴)</td><td>HER2 과발현 유방암. 부작용 <b>심장독성</b>(심초음파 f/u). T-DM1=항체약물접합체(ADC)</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box tip">표적치료 원리 = <b>Oncogene addiction</b>(발암유전자 중독): 특정 신호경로 차단으로 암세포 증식 억제.</div>
+  </section>
+
+  <section class="card quiz" id="quiz" data-search>
+    <h2><span class="num">？</span>오답·헷갈림 노트 <span class="tag">클릭하면 답 공개</span></h2>
+
+    <details><summary>출혈성 방광염을 일으키는 항암제와 예방법은?</summary>
+      <div class="ans"><b>Cyclophosphamide·Ifosfamide</b>(대사체 acrolein). 예방 <b>MESNA + 수분공급·잦은 배뇨</b>.</div></details>
+
+    <details><summary>Doxorubicin(Adriamycin)의 용량제한 독성과 관리는?</summary>
+      <div class="ans"><b>심장독성</b>(축적성 울혈성심부전). 누적 <b>≤500mg/m²</b>, 투여 전 <b>심초음파</b>. 소변 적색, 혈관외유출 시 조직괴사.</div></details>
+
+    <details><summary>Vincristine의 특징적 독성은? 골수억제가 심한가?</summary>
+      <div class="ans"><b>말초신경병증·변비·장폐색</b>이 DLT. <b>골수억제는 드물다</b>(반면 vinblastine은 골수억제가 강함). 1일 최대 2mg.</div></details>
+
+    <details><summary>고용량 MTX의 신독성을 줄이는 두 가지는?</summary>
+      <div class="ans"><b>Leucovorin rescue</b> + <b>소변 알칼리화</b>(sodium bicarbonate, pH≥7). + 충분한 수분, TDM.</div></details>
+
+    <details><summary>5-FU/capecitabine의 수족증후군 완화법은?</summary>
+      <div class="ans"><b>Vitamin B6(pyridoxine)</b>. capecitabine은 경구 5-FU 전구약제(수족증후군은 오히려 더 흔함).</div></details>
+
+    <details><summary>찬 것에 노출되면 악화되는 말초신경병증 항암제는?</summary>
+      <div class="ans"><b>Oxaliplatin</b>. (cisplatin은 신독성·이독성이 특징)</div></details>
+
+    <details><summary>Paclitaxel 투여 전 전처치가 필요한 이유는?</summary>
+      <div class="ans"><b>과민반응</b>(투여 20분 내, 1·2차 투여 시 90%) 때문. 항히스타민·스테로이드 전처치.</div></details>
+
+    <details><summary>BBB를 통과해 뇌종양에 쓸 수 있는 알킬화제는?</summary>
+      <div class="ans"><b>Carmustine(BCNU)·Lomustine(CCNU)</b> — 지용성이 강해 BBB 통과.</div></details>
+
+    <details><summary>Aromatase 억제제는 폐경 전 여성에게 효과적인가?</summary>
+      <div class="ans">❌ <b>폐경 후</b>에만 효과(난소 에스트로겐이 주가 아닌 경우). 폐경 전엔 GnRH 유사체로 난소 억제.</div></details>
+
+    <details><summary>Tamoxifen의 주요 위험 부작용은?</summary>
+      <div class="ans"><b>자궁내막암 위험 증가, 혈전증</b>. (ER 길항제, 호르몬수용체 양성 유방암 1선)</div></details>
+  </section>
+
+  <footer>항암제 I (세포독성) 시험대비 · 전보민 교수(2026.05.06) · 강의안 + 전사 기반 · 학습 보조용</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

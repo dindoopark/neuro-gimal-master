@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>두부·척수손상 — 시험대비 정리</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>두부 · 척수손상</h1>
+    <span class="sub">2026.04.22 · 신경계 2주차 · 하은진 교수 &nbsp;|&nbsp; 강의안 + 전사 통합</span>
+  </div>
+  <div class="controls">
+    <input id="search" placeholder="🔎 검색 (예: Cushing, 척수쇽, herniation, Monro-Kellie)…">
+    <button class="btn" onclick="toggleAll(true)">＋ 모두 펴기</button>
+    <button class="btn" onclick="toggleAll(false)">－ 모두 접기</button>
+    <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="home" href="index.html">← 전체 목록</a>
+
+  <nav class="toc"><b>목차</b>
+    <ol>
+      <li><a href="#s0">한눈에 보기</a></li>
+      <li><a href="#s1">두부외상 종류</a></li>
+      <li><a href="#s2">두개내압(ICP)·뇌탈출</a></li>
+      <li><a href="#s3">뇌관류(CPP·CBF)</a></li>
+      <li><a href="#s4">척수손상</a></li>
+      <li><a href="#s5">척수쇽</a></li>
+      <li><a href="#s6">중환자 간호</a></li>
+      <li><a href="#quiz">오답·헷갈림 노트</a></li>
+    </ol>
+  </nav>
+
+  <div class="box tip" style="margin-bottom:18px">ℹ️ 이 강의는 6/10 기말 <b>찝어준 24문제에는 직접 포함되지 않았지만</b>, ICP·중환자 개념이 특수치료 문항과 연결됩니다. ICP 심화는 <a href="06_신경계_특수치료.html">특수치료 정리</a> 참고.</div>
+
+  <section class="card snapshot" id="s0" data-search>
+    <h2><span class="num">★</span>한눈에 보기</h2>
+    <ul>
+      <li><span class="t">TBI 치료 원칙</span> — 1차 손상은 되돌릴 수 없음 → <b>2차 손상 예방</b>이 핵심(ICP 관리). 예방적 항경련제 7일</li>
+      <li><span class="t">Monro-Kellie</span> — 두개골=닫힌 상자. 부피 보상 한계 넘으면 작은 부피↑에도 ICP 급상승</li>
+      <li><span class="t">⚠️ Cushing 삼징후</span> — <b>혈압↑·서맥·불규칙호흡</b> = ICP 상승의 <b>말기(last sign)</b></li>
+      <li><span class="t">척수쇽</span> — 교감신경 마비 → <b>저혈압+서맥</b>(출혈성쇽의 빈맥과 반대!)</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s1" data-search>
+    <h2><span class="num">1</span>두부외상 종류</h2>
+    <ul>
+      <li><b>1차 손상:</b> 뇌진탕(concussion), 뇌좌상(contusion: 충좌상·반충좌상), <b>미만성 축삭손상(DAI, 회전 가속)</b> — 정상의식~코마까지 다양</li>
+      <li><b>두개내 출혈:</b> 경막외출혈(EDH)·경막하출혈(SDH)·지주막하출혈(SAH)·뇌내출혈(ICH)</li>
+      <li>기전: 교통사고·스포츠/레저(다이빙)·추락·관통상</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s2" data-search>
+    <h2><span class="num">2</span>두개내압(ICP) & 뇌탈출</h2>
+    <ul>
+      <li>정상 성인 ICP <b>10~15 mmHg</b>. IICP 원인: 뇌부피↑(종양·혈종·미만성부종), CSF↑(폐쇄성 수두증), 혈액량↑(정맥혈전)</li>
+      <li>증상: 아침 두통·오심·구토, 시야흐림, <b>의식저하, 동공산대/CN3 마비, 상방주시마비(Parinaud), 유두부종</b></li>
+    </ul>
+    <div class="box warn">
+      <span class="label">⚠️ Cushing 삼징후 (ICP 상승의 마지막 신호)</span>
+      <b>① 혈압 상승 ② 서맥(bradycardia) ③ 불규칙 호흡(Cheyne-Stokes)</b> — 나타나면 임박한 위기.
+    </div>
+    <h3>뇌탈출 (Herniation)</h3>
+    <ul>
+      <li><b>Uncal herniation:</b> CN3 마비(안검하수·동공산대·내측주시제한), PCA경색(반대측 동측반맹), Duret 출혈(뇌간)</li>
+      <li>동공 소견: 편측 산대=uncal herniation / 양측 산대·고정=심한 IICP·뇌사 / pinpoint=뇌교출혈·약물</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s3" data-search>
+    <h2><span class="num">3</span>뇌관류 — CPP · CBF</h2>
+    <ul>
+      <li><b>CPP = MAP − ICP.</b> 정상 70~100 mmHg, <span class="key">&lt;50 mmHg = 허혈·신경세포 사망</span></li>
+      <li><b>CBF</b>(2차 손상 핵심): 정상 &gt;50 / oligemia 20~50 / penumbra 10~20(전기적 실패, 생존가능) / core &lt;10(ATP 고갈, 비가역)</li>
+      <li><b>PRx</b>(pressure reactivity index): MAP-ICP 상관계수. ≤0.3 자동조절 유지 / &gt;0.3 자동조절 손상</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s4" data-search>
+    <h2><span class="num">4</span>척수손상</h2>
+    <ul>
+      <li>손상기전: <b>굴곡·신전·회전·압박·복합</b>손상. 예: <b>Hangman 골절(C2, 신전)</b>, <b>Jefferson 골절(C1, 압박)</b></li>
+      <li>주요 증상: 감각장애, 운동장애, <b>장 마비(ileus)</b>, <b>T5 이상 손상 시 위산과다 → 위궤양·출혈</b>, 배뇨·배변 장애</li>
+      <li>호흡: <b>C3 이상 손상 = poor respiratory drive</b>, 늑간신경 마비로 흉곽 팽창 불가 → 얕은 호흡·객담 배출 곤란</li>
+      <li>수술: 손상 자체는 못 되돌림 → 압박 구조물 제거·정렬·고정으로 <b>추가 손상 예방 + 체위변경·재활 가능</b>하게</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s5" data-search>
+    <h2><span class="num">5</span>⭐ 척수쇽 (Spinal shock)</h2>
+    <div class="box warn">
+      <span class="label">⚠️ 척수쇽 vs 출혈성쇽 — 핵심 감별</span>
+      척수쇽: <b>교감신경 마비 → 저혈압</b> + <b>부교감 상대적 항진 → 서맥</b>. ↓혈압·↓맥박·↓체온·↓호흡수.<br>
+      <b>출혈성쇽은 빈맥(보상)인데, 척수쇽은 서맥</b> — 이 점이 결정적 차이!
+    </div>
+    <ul><li>치료: 승압제(dopamine·norepinephrine), 서맥엔 <b>atropine</b></li></ul>
+  </section>
+
+  <section class="card" id="s6" data-search>
+    <h2><span class="num">6</span>중환자실 간호 (척수손상)</h2>
+    <ul>
+      <li>인공호흡기: 적절한 TV·PEEP·RR, 횡격막 기능·MIP 평가 → 기관절개 필요성 결정</li>
+      <li>척수쇽 승압(dopamine/NE), 서맥 atropine, <b>VAP 예방 번들</b></li>
+      <li><b>스트레스성 궤양 예방, 장폐색 관리, DVT 예방(필수! 고위험), 욕창 예방</b></li>
+      <li>조기 재활(관절구축·호흡근 약화 예방, 전기자극), 정서적 지지(섬망·우울)</li>
+    </ul>
+  </section>
+
+  <section class="card quiz" id="quiz" data-search>
+    <h2><span class="num">？</span>오답·헷갈림 노트 <span class="tag">클릭하면 답 공개</span></h2>
+
+    <details><summary>Cushing 삼징후는 무엇이고 언제 나타나나?</summary>
+      <div class="ans"><b>혈압↑ · 서맥 · 불규칙 호흡</b>. ICP 상승의 <b>말기(last sign)</b> — 임박한 뇌탈출 경고.</div></details>
+
+    <details><summary>척수쇽과 출혈성쇽의 맥박 차이는?</summary>
+      <div class="ans">출혈성쇽=<b>빈맥</b>(보상), 척수쇽=<b>서맥</b>(교감마비+부교감항진). 둘 다 저혈압이지만 맥박이 반대.</div></details>
+
+    <details><summary>편측 동공산대가 의미하는 것은?</summary>
+      <div class="ans"><b>Uncal herniation</b>(CN3 압박). 양측 산대·고정은 심한 IICP·뇌사, pinpoint는 뇌교출혈·약물.</div></details>
+
+    <details><summary>TBI의 1차 손상은 약으로 치료하나?</summary>
+      <div class="ans">❌ 1차 손상은 되돌릴 수 없음. 치료 목표는 <b>2차 손상 예방</b>(ICP 관리). 예방적 항경련제는 7일.</div></details>
+
+    <details><summary>C3 이상 경추손상에서 가장 위험한 것은?</summary>
+      <div class="ans"><b>호흡부전</b>(poor respiratory drive, 횡격막·늑간 마비). 기관절개·인공호흡 고려.</div></details>
+
+    <details><summary>CPP가 50 미만이면?</summary>
+      <div class="ans">허혈·신경세포 사망 위험. 정상 CPP 70~100. CPP=MAP−ICP.</div></details>
+
+    <details><summary>척수손상에서 반드시 해야 하는 예방 간호는?</summary>
+      <div class="ans"><b>DVT 예방</b>(매우 고위험, must do), 스트레스성 궤양 예방, 욕창 예방, VAP 번들.</div></details>
+  </section>
+
+  <footer>두부·척수손상 시험대비 · 하은진 교수(2026.04.22) · 강의안 + 전사 기반 · 학습 보조용</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

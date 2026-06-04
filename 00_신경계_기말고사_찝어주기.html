@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎯 신경계 기말 출제 포인트 (찝어주기)</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .qbox{border:1px solid var(--line);border-radius:10px;margin:10px 0;overflow:hidden}
+  .qhead{display:flex;gap:10px;align-items:center;padding:10px 14px;background:#fff7ed;flex-wrap:wrap}
+  .qno{flex:none;width:30px;height:30px;background:var(--warn);color:#fff;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .qtype{font-size:11px;padding:2px 9px;border-radius:20px;font-weight:700}
+  .qtype.obj{background:#dbeafe;color:#1e40af}
+  .qtype.subj{background:#fce7f3;color:#9d174d}
+  .slide{font-size:12px;background:#1f2933;color:#fff;padding:2px 8px;border-radius:5px;font-weight:600}
+  .qtitle{font-weight:600;flex:1;min-width:200px}
+  .qbody{padding:12px 14px;font-size:14.5px;background:#fff}
+  .qbody .hint::before{content:"💡 ";}
+  .qbody .hint{background:var(--good-soft);border-radius:7px;padding:8px 12px;margin-top:6px}
+  .prof-tag{font-size:12px;color:var(--muted)}
+  .summary-row{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 18px;text-align:center}
+  .stat b{display:block;font-size:24px;color:var(--warn)}
+  .stat span{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>🎯 신경계 기말고사 — 출제 포인트 (찝어주기)</h1>
+    <span class="sub">교수님이 직접 짚어준 24문제 · 슬라이드 번호 포함</span>
+  </div>
+  <div class="controls">
+    <input id="search" placeholder="🔎 검색 (예: NMDA, 크립토코쿠스, Stupp, nimodipine)…">
+    <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="home" href="index.html">← 전체 목록</a>
+
+  <section class="card exam" data-search>
+    <h2><span class="num">!</span>시험 정보</h2>
+    <div class="summary-row">
+      <div class="stat"><b>24</b><span>총 문항</span></div>
+      <div class="stat"><b>4</b><span>주관식(짧은 서술)</span></div>
+      <div class="stat"><b>20</b><span>객관식</span></div>
+      <div class="stat"><b>6/10</b><span>(수) 17:00 · 502호</span></div>
+    </div>
+    <div class="box warn">
+      <span class="label">⚠️ 공부 전략</span>
+      교수님이 <b>슬라이드 번호까지</b> 짚어줬습니다. 아래 번호 슬라이드를 <b>강의안에서 직접</b> 펴놓고 보는 게 가장 확실합니다.
+      <b>주관식 4문제</b>(아래 분홍 SUBJ)는 직접 써야 하니 우선 암기하세요.
+    </div>
+  </section>
+
+  <!-- 김태정 stroke -->
+  <section class="card" data-search>
+    <h2><span class="num">1</span>Stroke <span class="prof-tag">· 김태정 교수 · 2문항</span></h2>
+
+    <div class="qbox"><div class="qhead"><span class="qno">1</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 9</span>
+      <span class="qtitle">허혈성 뇌졸중의 <b>기전</b> (옳은/그른 것)</span></div>
+      <div class="qbody">5분류: Large artery atherosclerosis / Small vessel occlusion(&lt;15mm) / Cardioembolism(AF·판막) / Other determined(모야모야·박리·암) / Undetermined(negative·2개이상·incomplete).
+        <div class="hint">병변 패턴으로 구분: 한쪽 영역=LAA, 양측산재=심장성, 단일 소병변=소혈관. → <a href="01_신경계_Stroke_TIA.html#s2">Stroke 정리 ②</a></div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">2</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 54·58</span>
+      <span class="qtitle">Acute Ischemic Stroke의 <b>MR 특성</b></span></div>
+      <div class="qbody">초급성기(12h내): DWI 신호증가, T1 약간 저신호, T2 약간 고신호 / 급성기: 부종·mass effect, 출혈성 변환, 재개통. 아급성기(1-3주): T2 shine-through, ADC pseudonormalization.
+        <div class="hint">DWI=가장 민감(30분 내 확산제한), FLAIR 변화=6~8h↑ 경과. → <a href="01_신경계_Stroke_TIA.html#s6">Stroke 정리 ⑥ 영상</a></div></div></div>
+  </section>
+
+  <!-- 김준순 자가면역 -->
+  <section class="card" data-search>
+    <h2><span class="num">2</span>자가면역질환 <span class="prof-tag">· 김준순 교수 · 3문항</span></h2>
+
+    <div class="qbox"><div class="qhead"><span class="qno">3</span><span class="qtype subj">주관식</span><span class="slide">슬라이드 62~70 (케이스 66~)</span>
+      <span class="qtitle">항 <b>NMDA 수용체 항체</b> 양성 질환</span></div>
+      <div class="qbody"><b>케이스:</b> 젊은 여성, 오심·의식혼미 → 검사 결과 anti-NMDA-R 항체 양성.<br>
+        <b>물음:</b> 진단 / 치료 / <b>동반되는 암종</b> 중에서 짧게 서술.
+        <div class="hint">핵심 답: 동반 종양 = <b>난소 기형종(ovarian teratoma)</b>. 치료 = 종양 제거 + 면역치료(스테로이드·IVIG·혈장교환, 2차 rituximab). → 자가면역 자료에서 상세 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">4</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 51</span>
+      <span class="qtitle"><b>다발성 경화증(MS)</b> 진단 — MRI/뇌척수액 소견</span></div>
+      <div class="qbody">진단 단서: MRI 백질 다발성 병변(시공간 파종), <b>뇌척수액 oligoclonal band(OCB) 양성</b>.
+        <div class="hint">CSF 올리고클로날 밴드가 키워드. → 자가면역 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">5</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 94 (거의 마지막)</span>
+      <span class="qtitle"><b>길랑-바레 증후군(GBS)</b> 환자 management</span></div>
+      <div class="qbody">치료: IVIG 또는 혈장교환(plasmapheresis). <b>호흡근 마비 모니터링</b>(폐활량/NIF), 자율신경 불안정 관찰. (스테로이드는 효과 없음)
+        <div class="hint">문항 지문을 자세히 읽으면 답 가능하다고 교수님 언급. → 자가면역 자료에서 정리 예정</div></div></div>
+  </section>
+
+  <!-- 정기영 뇌전증 -->
+  <section class="card" data-search>
+    <h2><span class="num">3</span>뇌전증 <span class="prof-tag">· 정기영 교수 · 5문항</span></h2>
+
+    <div class="qbox"><div class="qhead"><span class="qno">6</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 5</span>
+      <span class="qtitle"><b>뇌전증의 정의</b> — 어떤 것이 뇌전증 발작인가</span></div>
+      <div class="qbody">예: "처음 발생한 발작…", "두 차례 발작…" 중 무엇이 뇌전증으로 진단되는지.
+        <div class="hint">핵심: unprovoked seizure <b>24시간 간격 2회↑</b> = 뇌전증(하루 2회는 1회로 봄). 또는 1회+재발위험 60%↑, 또는 증후군. → <a href="뇌전증_시험대비_샘플.html#s1">뇌전증 정리 ①</a></div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">7</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 59</span>
+      <span class="qtitle">발작의 <b>응급치료</b></span></div>
+      <div class="qbody">대중에게 알려진 발작 응급처치.
+        <div class="hint">핵심: <b>3S(Stay·Safe·Side)</b>, 입에 아무것도 넣지 않기, 억지로 붙잡지 않기. <b>5분 넘으면</b> status 위험 → 응급. → <a href="뇌전증_시험대비_샘플.html#s7">뇌전증 정리 ⑦</a></div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">8</span><span class="qtype subj">주관식</span><span class="slide">슬라이드 40</span>
+      <span class="qtitle">뇌전증 <b>치료 방법</b>의 큰 갈래 나열</span></div>
+      <div class="qbody"><b>세부 약물명은 불필요</b>, 큰 가지만 몇 개 나열하면 됨.
+        <div class="hint">답: ① <b>약물치료</b>(항발작약) ② <b>수술</b>(절제) ③ <b>신경조절</b>(VNS·DBS) ④ <b>식이요법</b>(케톤식). → <a href="뇌전증_시험대비_샘플.html#s6">뇌전증 정리 ⑥</a></div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">9</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 42</span>
+      <span class="qtitle"><b>항발작약(ASM)</b> 치료</span></div>
+      <div class="qbody">4대 기전: 이온채널(Na/Ca) / 신경전달물질(글루타메이트↓·GABA↑) / SV2A(레비티라세탐) / α2δ(가바펜틴·프레가발린). 2/3 조절, 2종 실패 시 수술 고려.
+        <div class="hint"><a href="뇌전증_시험대비_샘플.html#s6">뇌전증 정리 ⑥ 약물 4클래스 표</a></div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">10</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 49·50·51</span>
+      <span class="qtitle">뇌전증 <b>수술적 치료의 적응증</b></span></div>
+      <div class="qbody">3대 조건: ① 발생부위 명확 ② 절제 가능한 <b>단일 국소</b> ③ 절제해도 중요기능 손상 없음. 측두엽 origin이 성적 최고.
+        <div class="hint"><a href="뇌전증_시험대비_샘플.html#s6">뇌전증 정리 ⑥ 수술</a></div></div></div>
+  </section>
+
+  <!-- 김준순 감염 -->
+  <section class="card" data-search>
+    <h2><span class="num">4</span>신경계 감염성질환 <span class="prof-tag">· 김준순 교수 · 5문항</span></h2>
+
+    <div class="qbox"><div class="qhead"><span class="qno">11</span><span class="qtype subj">주관식</span><span class="slide">슬라이드 7</span>
+      <span class="qtitle">급성 세균성 뇌수막염 — 가장 <b>특이한 원인균</b></span></div>
+      <div class="qbody">원인균 목록 중 "가장 특이한 것"을 골라 쓰기(슬라이드에 표시됨).
+        <div class="hint">슬라이드 7번을 꼭 직접 확인! → 감염 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">12</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 8</span>
+      <span class="qtitle">세균성 뇌수막염 — <b>특정 대상 항생제</b></span></div>
+      <div class="qbody">empirical treatment 중, 특정 대상에게 추가 처방해야 할 항생제.
+        <div class="hint">예: 고령/면역저하 → Listeria 커버 위해 <b>ampicillin</b> 추가. → 감염 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">13</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 13</span>
+      <span class="qtitle">바이러스 뇌염 — <b>병변 위치별 원인 바이러스</b></span></div>
+      <div class="qbody">전두엽/측두엽/후두엽 등 특정 위치를 잘 침범하는 바이러스.
+        <div class="hint">핵심: <b>측두엽 → HSV(단순포진) 뇌염</b>. → 감염 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">14</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 45·47·49</span>
+      <span class="qtitle"><b>결핵균 뇌감염</b> — 일반적 치료/후유증</span></div>
+      <div class="qbody">결핵성 뇌수막염 치료·후유증 일반 설명.
+        <div class="hint">→ 감염 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">15</span><span class="qtype subj">주관식</span><span class="slide">슬라이드 39</span>
+      <span class="qtitle"><b>크립토코쿠스 뇌수막염</b> — 약물 치료</span></div>
+      <div class="qbody">약물적 치료법을 기억해 서술.
+        <div class="hint">핵심: <b>Amphotericin B + Flucytosine</b>(유도) → Fluconazole(유지). → 감염 자료에서 정리 예정</div></div></div>
+  </section>
+
+  <!-- 하은진 특수치료 -->
+  <section class="card" data-search>
+    <h2><span class="num">5</span>신경계 특수치료 <span class="prof-tag">· 하은진 교수 · 5문항</span></h2>
+
+    <div class="qbox"><div class="qhead"><span class="qno">16</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 79</span>
+      <span class="qtitle">하은진 교수 강조 <b>CLABSI 번들</b> (EVD 감염예방)</span></div>
+      <div class="qbody">"클렉시 번들"=<b>CLABSI 번들</b>(중심정맥관 혈류감염 예방, EVD 감염예방에 적용).
+        <div class="hint">5요소: ①손위생 ②최대멸균차단 ③클로르헥시딘 피부소독 ④최적 부위선택 ⑤매일 필요성 검토·즉시 제거. → <a href="06_신경계_특수치료.html#s4">특수치료 §4</a></div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">17</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 6·7·21</span>
+      <span class="qtitle"><b>두개내압(ICP)</b>을 낮추는 치료법 (옳고 그름)</span></div>
+      <div class="qbody">ICP 상승 시 기본 치료법.
+        <div class="hint">핵심: head up 30°, 진정, 삼투요법(mannitol/hypertonic saline), 과환기, EVD. → 특수치료 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">18</span><span class="qtype obj">케이스</span><span class="slide">슬라이드 11~ / 116</span>
+      <span class="qtitle"><b>SAH grade</b>별 치료 (case)</span></div>
+      <div class="qbody">SAH에서 poor grade vs good grade — <b>poor grade 치료법</b>(슬라이드 116 프로토콜).
+        <div class="hint">→ 특수치료 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">19</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 101</span>
+      <span class="qtitle"><b>목표체온유지(TTM)</b> — 주의점</span></div>
+      <div class="qbody">Targeted Temperature Management 시 주의/필요 사항.
+        <div class="hint">→ 특수치료 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">20</span><span class="qtype obj">객관식</span><span class="slide">슬라이드 39~46</span>
+      <span class="qtitle"><b>진정 및 코마 치료</b></span></div>
+      <div class="qbody">우선 사용 약재, <b>propofol → PRIS(propofol infusion syndrome) 주의</b>, midazolam 주의점.
+        <div class="hint">→ 특수치료 자료에서 정리 예정</div></div></div>
+  </section>
+
+  <!-- 김재용 뇌종양 -->
+  <section class="card" data-search>
+    <h2><span class="num">6</span>Brain Tumors (뇌종양) <span class="prof-tag">· 김재용 교수 · 4문항</span></h2>
+
+    <div class="qbox"><div class="qhead"><span class="qno">21</span><span class="qtype obj">객관식</span><span class="slide">(슬라이드 추후)</span>
+      <span class="qtitle">뇌종양 <b>일반</b> — WHO 등급·ICP 상승기전·치료법</span></div>
+      <div class="qbody">WHO grade(외울 필요X, 개념), 두개내압 상승 기전, 치료 방법 일반.
+        <div class="hint">→ 뇌종양 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">22</span><span class="qtype obj">객관식</span><span class="slide">(슬라이드 추후)</span>
+      <span class="qtitle"><b>전이성 뇌종양</b></span></div>
+      <div class="qbody">어디서 잘 전이되는지, 치료, 빈도(고령화·MRI 접근성↑ → 발견 증가).
+        <div class="hint">원발: 폐암이 가장 흔함. → 뇌종양 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">23</span><span class="qtype obj">객관식</span><span class="slide">(슬라이드 추후)</span>
+      <span class="qtitle"><b>악성신경교종</b> — 진단/수술</span></div>
+      <div class="qbody"><b>5-ALA</b>(형광유도수술), MRI 등 정확한 종양 위치 확인·수술 도움.
+        <div class="hint">5-ALA = 형광물질, 수술 중 종양 경계 식별. → 뇌종양 자료에서 정리 예정</div></div></div>
+
+    <div class="qbox"><div class="qhead"><span class="qno">24</span><span class="qtype obj">객관식</span><span class="slide">(슬라이드 추후)</span>
+      <span class="qtitle"><b>교모세포종(GBM)</b> 표준치료</span></div>
+      <div class="qbody">표준치료 프로토콜(자세히는 X).
+        <div class="hint">핵심: <b>Stupp protocol</b> = 수술 + 방사선 + temozolomide(테모졸로마이드) 동시·보조. → 뇌종양 자료에서 정리 예정</div></div></div>
+  </section>
+
+  <section class="card exam" data-search>
+    <h2><span class="num">✓</span>주관식 4문제 (꼭 암기!)</h2>
+    <ol>
+      <li><b>anti-NMDA-R 뇌염</b> — 동반 암종(난소 기형종)/진단/치료 <span class="slide">자가면역 62~70</span></li>
+      <li><b>뇌전증 치료</b> 큰 갈래 나열(약물·수술·신경조절·식이) <span class="slide">뇌전증 40</span></li>
+      <li><b>세균성 뇌수막염</b> 가장 특이한 원인균 <span class="slide">감염 7</span></li>
+      <li><b>크립토코쿠스 뇌수막염</b> 약물치료(Ampho B+Flucytosine→Fluconazole) <span class="slide">감염 39</span></li>
+    </ol>
+  </section>
+
+  <footer>출제 포인트는 교수님 구두 안내(전사) 기반 · 슬라이드 번호는 강의안 직접 확인 권장 · 학습 보조용</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

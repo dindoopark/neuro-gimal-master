@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>중추신경계 약물 I — 시험대비 정리</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>중추신경계 약물 I — 파킨슨병 · 뇌전증</h1>
+    <span class="sub">2026.05.20 · 약리학 12주차 · 전보민 교수 &nbsp;|&nbsp; 강의안 + 전사 통합</span>
+  </div>
+  <div class="controls">
+    <input id="search" placeholder="🔎 검색 (예: levodopa, carbidopa, phenytoin, wearing-off)…">
+    <button class="btn" onclick="toggleAll(true)">＋ 모두 펴기</button>
+    <button class="btn" onclick="toggleAll(false)">－ 모두 접기</button>
+    <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="home" href="index.html">← 전체 목록</a>
+
+  <nav class="toc"><b>목차</b>
+    <ol>
+      <li><a href="#s0">한눈에 보기</a></li>
+      <li><a href="#s1">파킨슨병 병태</a></li>
+      <li><a href="#s2">⭐파킨슨 약물</a></li>
+      <li><a href="#s3">뇌전증 분류</a></li>
+      <li><a href="#s4">⭐항뇌전증약(AED)</a></li>
+      <li><a href="#quiz">오답·헷갈림 노트</a></li>
+    </ol>
+  </nav>
+
+  <section class="card snapshot" id="s0" data-search>
+    <h2><span class="num">★</span>한눈에 보기 — CNS 약리 원리</h2>
+    <ul>
+      <li><span class="t">신경전달물질 부족</span> → 보충: <b>우울증</b>(세로토닌↓), <b>파킨슨</b>(도파민↓)</li>
+      <li><span class="t">신경전달물질 과다</span> → 감소: <b>뇌전증</b>(글루타메이트↑), <b>조현병</b>(도파민↑)</li>
+      <li><span class="t">CNS 약물 특징</span> — 부작용 많음(한 전달물질이 여러 회로 담당) + <b>BBB</b>로 전달 어려움</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s1" data-search>
+    <h2><span class="num">1</span>파킨슨병 — 병태생리</h2>
+    <ul>
+      <li><b>중뇌 흑질(substantia nigra) 도파민 신경세포 소실</b> → 흑질-선조체 경로 도파민 부족</li>
+      <li>선조체 균형: <b>도파민(억제, 부드러운 시동)</b> ↔ <b>아세틸콜린(흥분, 근긴장↑)</b> → GABA 출력</li>
+      <li>운동증상: <b>안정 시 진전·강직·서동(bradykinesia)·자세불안정</b> / 비운동: 우울·인지저하·자율신경(기립성저혈압·요정체·연하·불면)</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s2" data-search>
+    <h2><span class="num">2</span>⭐ 파킨슨병 약물</h2>
+    <div class="box warn">
+      <span class="label">⭐ Levodopa (L-dopa) — 가장 효과적, 치료의 근간</span>
+      도파민은 BBB 통과 못함 → 전구체 L-dopa가 <b>LAT-1 수송체</b>로 BBB 통과 → CNS에서 <b>DOPA decarboxylase</b>로 도파민 전환.<br>
+      <b>장기투여 한계:</b> ① <b>wearing-off</b>(약효마모, 예측가능) ② <b>on-off</b>(스위치, 예측불가) ③ <b>이상운동증(LID)</b>(약물농도 최고일 때).<br>
+      <b>부작용:</b> 오심·구토(CTZ 자극), 부정맥, 기립성저혈압(낙상예방), 정신증(환각).
+    </div>
+    <div class="tbl"><table>
+      <thead><tr><th>약물</th><th>기전</th><th>포인트</th></tr></thead>
+      <tbody>
+        <tr><td><b>Carbidopa+Levodopa</b>(Sinemet)</td><td>말초 decarboxylase 억제</td><td>CNS 도달률↑(2→10%), 말초 오심·심혈관 부작용↓. <b>비타민B6 영향 없음</b>(L-dopa 단독은 B6로 효과↓)</td></tr>
+        <tr><td>+Entacapone(Stalevo)</td><td><b>COMT 억제</b></td><td>말초 L-dopa 분해 차단 → 반감기↑</td></tr>
+        <tr><td><b>MAO-B 억제제</b><br>selegiline·rasagiline</td><td>선조체 도파민 분해 억제</td><td>초기 단독(L-dopa 지연), 신경보호 가능성. <b>불면(정오 전 복용)</b></td></tr>
+        <tr><td><b>도파민 작용제</b><br>ropinirole·pramipexole</td><td>수용체 직접 작용</td><td>초기 first-line(LID 적음). 부작용 <b>돌발성 졸음, 충동조절장애</b>(도박·성욕·쇼핑)</td></tr>
+        <tr><td><b>항콜린제</b><br>trihexyphenidyl·benztropine</td><td>선조체 무스카린 차단</td><td>진전 개선(초기). 중추(진정·섬망·환각)·말초 항콜린(구갈·요정체)</td></tr>
+        <tr><td><b>Amantadine</b></td><td>도파민 분비↑ + <b>NMDA(글루타메이트) 차단</b></td><td>이상운동증 완화. 원래 A형 인플루엔자 항바이러스제</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="card" id="s3" data-search>
+    <h2><span class="num">3</span>뇌전증 분류</h2>
+    <ul>
+      <li><b>부분(focal) 발작:</b> 단순부분(의식 유지, 20~60초) / 복합부분(의식 손상 + 자동증, 45~90초)</li>
+      <li><b>전신(generalized) 발작:</b>
+        <ul>
+          <li>강직간대(tonic-clonic, 대발작): 가장 흔함, 강직기→간대기, 배뇨·타액↑, &lt;90초</li>
+          <li><b>소발작(absence, petit mal): 시상(thalamus)에서 발생, 소아</b>, 멍하니 응시 10~30초</li>
+          <li>무긴장(atonic), 근간대(myoclonic, 수면박탈 청소년), 열성발작(소아 최다, 후유증 없음)</li>
+          <li><b>뇌전증지속증(status epilepticus): 응급</b>, 15~30분↑ 지속/반복, 영구손상·사망 위험</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card" id="s4" data-search>
+    <h2><span class="num">4</span>⭐ 항뇌전증약 (AED) — 3대 작용기전</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>기전</th><th>작용</th><th>대표 약물</th></tr></thead>
+      <tbody>
+        <tr><td><b>GABA 강화</b></td><td>억제성 GABA 작용↑</td><td><b>벤조디아제핀</b>(diazepam·lorazepam, Cl 채널 <b>개방 빈도↑</b>) / <b>바르비투르</b>(phenobarbital, Cl 채널 <b>개방 시간↑</b>)</td></tr>
+        <tr><td><b>Na⁺ 유입 억제</b></td><td>Na 채널 비활성화 연장 → 발화↓</td><td><b>Phenytoin, Carbamazepine, Valproic acid</b></td></tr>
+        <tr><td><b>Ca²⁺ 유입 억제</b></td><td>시상(thalamus) 작용</td><td>소발작(absence)에 사용</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box warn">
+      <span class="label">⚠️ Phenytoin (Dilantin) — 시험 포인트</span>
+      부분·강직간대·status에 사용(status는 IV). <b>치료지수 낮아 TDM 필수</b>.<br>
+      부작용: <b>잇몸비대(gingival hyperplasia, ~20% → 구강위생)</b>, 발진, 운동실조·복시, <b>기형유발(fetal hydantoin syndrome)</b>, 신생아 출혈(비타민K 의존 응고인자↓).
+    </div>
+    <ul>
+      <li>벤조·바르비투르 공통 부작용: 졸음·집중력저하, <b>장기 사용 후 중단 시 금단·의존</b>(GABA 수용체 감소)</li>
+      <li>약물치료: 60~70%는 1~2종 AED로 조절. ~30%는 약물난치성 → 수술·미주신경자극. <b>복합부분발작은 약물반응이 상대적으로 나쁨(관해율 &lt;50%)</b></li>
+      <li>3세대 brivaracetam: levetiracetam(SV2A)보다 친화력 15~30배↑, 성격변화 부작용 완화, BBB 빠르게 통과</li>
+    </ul>
+  </section>
+
+  <section class="card quiz" id="quiz" data-search>
+    <h2><span class="num">？</span>오답·헷갈림 노트 <span class="tag">클릭하면 답 공개</span></h2>
+
+    <details><summary>왜 도파민을 직접 투여하지 않고 levodopa를 쓰나?</summary>
+      <div class="ans"><b>도파민은 BBB를 통과 못함</b>. L-dopa(전구체)는 LAT-1 수송체로 BBB 통과 후 DOPA decarboxylase로 도파민 전환.</div></details>
+
+    <details><summary>Carbidopa를 levodopa에 같이 쓰는 이유는?</summary>
+      <div class="ans"><b>말초 DOPA decarboxylase 억제</b> → CNS 도달률↑(2→10%), 말초 오심·심혈관 부작용↓. (비타민B6 영향도 없앰)</div></details>
+
+    <details><summary>Wearing-off vs On-off 차이는?</summary>
+      <div class="ans"><b>Wearing-off</b>=약효마모, <b>예측가능</b>(다음 복용 전 약효 소실). <b>On-off</b>=스위치현상, <b>예측불가</b>(혈중농도와 무관, 도파민 저장능 고갈).</div></details>
+
+    <details><summary>도파민 작용제(ropinirole)의 특이 부작용은?</summary>
+      <div class="ans"><b>충동조절장애</b>(병적 도박·과다성욕·강박적 쇼핑/식이) + 돌발성 졸음. (중뇌-변연계 자극)</div></details>
+
+    <details><summary>Phenytoin의 대표적 부작용 두 가지는?</summary>
+      <div class="ans"><b>잇몸비대(gingival hyperplasia ~20%)</b>, <b>기형유발(fetal hydantoin syndrome)</b>. 치료지수 낮아 TDM 필요.</div></details>
+
+    <details><summary>소발작(absence)은 어디서 발생하나?</summary>
+      <div class="ans"><b>시상(thalamus)</b>. 주로 소아, 멍하니 응시 10~30초. Ca²⁺ 채널 억제 AED가 유효.</div></details>
+
+    <details><summary>벤조디아제핀과 바르비투르의 GABA 작용 차이는?</summary>
+      <div class="ans">벤조=Cl 채널 <b>개방 빈도↑</b>, 바르비투르=Cl 채널 <b>개방 시간↑</b>. 둘 다 status에 사용.</div></details>
+
+    <details><summary>Amantadine의 두 가지 작용기전은?</summary>
+      <div class="ans"><b>도파민 분비 촉진 + NMDA(글루타메이트) 수용체 차단</b>. 이상운동증 완화. 원래 항바이러스제(A형 인플루엔자).</div></details>
+
+    <details><summary>약물반응이 상대적으로 나쁜 발작 유형은?</summary>
+      <div class="ans"><b>복합부분발작(complex partial)</b> — 관해율 50% 미만.</div></details>
+  </section>
+
+  <footer>중추신경계 약물 I 시험대비 · 전보민 교수(2026.05.20) · 강의안 + 전사 기반 · 학습 보조용</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

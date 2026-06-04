@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>뇌전증(Epilepsy) — 시험대비 정리</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#1f2933; --muted:#6b7280;
+    --line:#e5e7eb; --accent:#2563eb; --accent-soft:#eff4ff;
+    --warn:#b45309; --warn-soft:#fff7ed; --good:#047857; --good-soft:#ecfdf5;
+    --pink:#be185d; --pink-soft:#fdf2f8;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Malgun Gothic","맑은 고딕","Segoe UI",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.7;font-size:16px}
+  a{color:var(--accent);text-decoration:none}
+
+  /* ── header ── */
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);
+    padding:14px 20px;box-shadow:0 1px 6px rgba(0,0,0,.04)}
+  .h-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  header h1{margin:0;font-size:20px}
+  header .sub{color:var(--muted);font-size:13px}
+  .controls{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  #search{flex:1;min-width:180px;padding:8px 12px;border:1px solid var(--line);
+    border-radius:8px;font-size:14px}
+  .btn{padding:7px 12px;border:1px solid var(--line);background:#fff;border-radius:8px;
+    cursor:pointer;font-size:13px;color:var(--ink)}
+  .btn:hover{background:var(--accent-soft);border-color:var(--accent)}
+
+  /* ── layout ── */
+  .wrap{max-width:920px;margin:0 auto;padding:22px 18px 80px}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:14px 18px;margin-bottom:22px}
+  nav.toc b{font-size:13px;color:var(--muted);letter-spacing:.04em}
+  nav.toc ol{margin:8px 0 0;padding-left:20px;columns:2;font-size:14px}
+  nav.toc li{margin:3px 0}
+
+  section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:20px 22px;margin-bottom:18px}
+  section.card>h2{margin:0 0 4px;font-size:19px;display:flex;align-items:center;gap:8px}
+  .num{display:inline-flex;width:26px;height:26px;background:var(--accent);color:#fff;
+    border-radius:7px;align-items:center;justify-content:center;font-size:14px;flex:none}
+  h3{font-size:16px;margin:18px 0 6px;color:var(--accent)}
+  ul{margin:6px 0;padding-left:22px}
+  li{margin:4px 0}
+  .en{color:var(--muted);font-style:normal}
+  .key{background:#fff3c4;padding:0 3px;border-radius:3px;font-weight:600}
+
+  /* ── callouts ── */
+  .box{border-radius:10px;padding:12px 16px;margin:14px 0;font-size:15px}
+  .box.tip{background:var(--accent-soft);border:1px solid #c7d8ff}
+  .box.warn{background:var(--warn-soft);border:1px solid #fdba74}
+  .box.warn b{color:var(--warn)}
+  .box .label{font-weight:700;font-size:12px;letter-spacing:.05em;display:block;margin-bottom:3px}
+
+  /* ── tables ── */
+  .tbl{overflow-x:auto;margin:12px 0}
+  table{border-collapse:collapse;width:100%;font-size:14px;min-width:480px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--accent-soft);color:#1e3a8a;font-weight:600}
+  tbody tr:nth-child(even){background:#fafbfc}
+
+  /* ── one-look summary ── */
+  .snapshot{background:linear-gradient(135deg,#eff4ff,#f5f3ff);border:1px solid #d6dcff}
+  .snapshot ul{list-style:none;padding:0}
+  .snapshot li{padding:6px 0;border-bottom:1px dashed #d6dcff}
+  .snapshot li:last-child{border:none}
+  .snapshot .t{font-weight:700;color:var(--accent)}
+
+  /* ── 오답노트 (details) ── */
+  .quiz details{border:1px solid var(--line);border-radius:9px;margin:9px 0;
+    padding:0;overflow:hidden;background:#fff}
+  .quiz details[open]{border-color:var(--accent)}
+  .quiz summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;
+    display:flex;gap:10px;align-items:flex-start;background:var(--pink-soft)}
+  .quiz summary::-webkit-details-marker{display:none}
+  .quiz summary::before{content:"Q";flex:none;width:22px;height:22px;background:var(--pink);
+    color:#fff;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;
+    font-size:13px}
+  .quiz details[open] summary{background:#fff;border-bottom:1px solid var(--line)}
+  .quiz .ans{padding:12px 16px 14px;font-size:15px;background:var(--good-soft)}
+  .quiz .ans::before{content:"A. ";font-weight:700;color:var(--good)}
+
+  .tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;
+    background:var(--accent-soft);color:#1e3a8a;margin-left:6px;vertical-align:middle}
+  .hidden{display:none!important}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+
+  /* ── print ── */
+  @media print{
+    header{position:static;box-shadow:none}
+    .controls,nav.toc,footer{display:none}
+    body{background:#fff;font-size:11.5pt}
+    section.card{border:1px solid #ccc;break-inside:avoid;box-shadow:none}
+    .quiz details{break-inside:avoid}
+    .quiz details:not([open])>*:not(summary){display:block!important} /* 인쇄 시 답 공개 */
+    .quiz .ans{background:#fff}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>뇌전증</h1>
+    <span class="sub">2026.05.06 · 신경계 4주차 · 정기영 교수 &nbsp;|&nbsp; 강의 전사 + 강의안 통합 정리</span>
+  </div>
+  <div class="controls">
+    <input id="search" placeholder="🔎 키워드 검색 (예: 압상스, 카바마제핀, 5분)…">
+    <button class="btn" onclick="toggleAll(true)">＋ 모두 펴기</button>
+    <button class="btn" onclick="toggleAll(false)">－ 모두 접기</button>
+    <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <nav class="toc">
+    <b>목차</b>
+    <ol>
+      <li><a href="#s0">한눈에 보기</a></li>
+      <li><a href="#s1">정의와 핵심 용어</a></li>
+      <li><a href="#s2">병태생리</a></li>
+      <li><a href="#s3">역학</a></li>
+      <li><a href="#s4">발작 분류·양상</a></li>
+      <li><a href="#s5">진단</a></li>
+      <li><a href="#s6">치료</a></li>
+      <li><a href="#s7">응급처치</a></li>
+      <li><a href="#quiz">오답·헷갈림 노트</a></li>
+    </ol>
+  </nav>
+
+  <!-- ── 한눈에 보기 ── -->
+  <section class="card snapshot" id="s0" data-search>
+    <h2><span class="num">★</span>한눈에 보기</h2>
+    <ul>
+      <li><span class="t">정의</span> — 유발요인 없는 발작(<span class="en">unprovoked seizure</span>)이 <span class="key">24시간 간격 2회 이상</span> 재발 = 뇌전증. (단, 재발위험 60%↑이거나 뇌전증증후군이면 1회로도 진단)</li>
+      <li><span class="t">기전</span> — 뇌의 <span class="key">전기조절 장애</span> = 흥분(글루타메이트)↑ 또는 억제(GABA)↓로 밸런스 붕괴</li>
+      <li><span class="t">분류</span> — 국소(<span class="en">focal</span>) vs 전반(<span class="en">generalized</span>) / 의식유지(aware) vs 손상(impaired awareness)</li>
+      <li><span class="t">진단 핵심</span> — <span class="key">병력청취 + 뇌파(EEG) + MRI</span> (EEG=기능, MRI=구조)</li>
+      <li><span class="t">치료</span> — 약물로 <span class="key">2/3는 조절</span>, 1/3은 난치(refractory)지만 <b>불치 아님</b>. 약 2종 실패 시 수술 고려</li>
+      <li><span class="t">응급</span> — <span class="key">3S(Stay·Safe·Side)</span>, 입에 아무것도 넣지 말 것. <span class="key">5분 넘으면</span> status로 갈 위험 → 응급</li>
+    </ul>
+  </section>
+
+  <!-- ── 1. 정의와 용어 ── -->
+  <section class="card" id="s1" data-search>
+    <h2><span class="num">1</span>정의와 핵심 용어</h2>
+
+    <h3>발작(Seizure)이란</h3>
+    <ul>
+      <li>핵심 2단어: <b>sudden &amp; transient</b> — 갑자기 생겼다가 <b>일과성</b>(특별한 치료 없이 저절로 회복)으로 지나가는 모든 신경학적 증상</li>
+      <li>발작 지속은 보통 <span class="key">1~2분</span>. 발작 중 = <span class="en">ictal</span>, 발작 사이 = <span class="en">interictal</span>, 직전 = preictal, 직후 = postictal</li>
+    </ul>
+
+    <h3>꼭 구분할 용어 쌍</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>용어</th><th>뜻</th></tr></thead>
+      <tbody>
+        <tr><td>Convulsive vs Non-convulsive</td><td>강한 근수축(대발작 양상)을 동반하면 convulsive, 아니면 non-convulsive</td></tr>
+        <tr><td><b>Epileptic</b> vs Non-epileptic seizure</td><td>뇌 전기방전이 원인이면 epileptic / 실신(syncope)·TIA 등 다른 원인이면 non-epileptic. <b>겉보기는 똑같아 감별진단이 중요</b></td></tr>
+        <tr><td>Provoked vs Unprovoked</td><td>독성·약물·대사 등 유발인자가 있으면 provoked. 에필렙시는 <b>unprovoked</b>가 특징</td></tr>
+        <tr><td>Acute symptomatic vs Remote symptomatic</td><td>뇌출혈·외상 직후 급성발작 = acute / 과거 병변(예: 10년 전 뇌경색)이 수년 뒤 일으키면 = remote (→ 에필렙시 가능성↑)</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="box tip">
+      <span class="label">뇌전증(Epilepsy) 진단 — 셋 중 하나면 OK</span>
+      ① unprovoked seizure가 <b>24시간 이상 간격으로 2회</b> 이상 (가장 전통적)<br>
+      ② <b>1회</b>지만 10년 내 재발위험 <b>60%↑</b> (예: 과거 뇌손상 + 발작파) <span class="tag">②③은 검사 필요</span><br>
+      ③ <b>뇌전증 증후군</b>으로 진단된 경우 (발작 이력 무관, 유전자·가족력 등)
+    </div>
+  </section>
+
+  <!-- ── 2. 병태생리 ── -->
+  <section class="card" id="s2" data-search>
+    <h2><span class="num">2</span>병태생리 (Pathophysiology)</h2>
+    <ul>
+      <li>근본은 <span class="key">흥분(excitation) ↔ 억제(inhibition)의 동적 균형 붕괴</span>. 평소엔 맞추다가 균형이 깨지는 순간 발작이 “뻥” 터짐</li>
+      <li>유발 방아쇠: 수면부족, 음주, 호르몬 변화(여성 월경주기) 등</li>
+    </ul>
+
+    <h3>국소 vs 전반 — 기전이 다르다</h3>
+    <div class="tbl"><table>
+      <thead><tr><th></th><th>국소 뇌전증 (Focal)</th><th>전반 뇌전증 (Generalized)</th></tr></thead>
+      <tbody>
+        <tr><th>핵심</th><td>국소 부위 → <b>epileptic network(자가발전) 형성</b></td><td>중앙 페이스메이커 = <b>시상(thalamus)</b>의 thalamo-cortical 투사</td></tr>
+        <tr><th>대표 원인</th><td><span class="key">해마경화증(hippocampal sclerosis)</span>, 피질이형성(cortical dysplasia, 소아), stroke·trauma·tumor</td><td><b>유전적</b> 소인(복합 유전자), T-type Ca²⁺ channel 이상</td></tr>
+        <tr><th>핵심 채널</th><td>Na⁺ 채널, 시냅스 불균형</td><td><b>시상의 T-type 칼슘채널</b></td></tr>
+        <tr><th>EEG</th><td>focal epileptiform discharge</td><td>양쪽 동시 generalized spike-wave discharge</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="box warn">
+      <span class="label">⏳ 잠복기 개념 (시험 포인트)</span>
+      뇌손상(initiating event) → <b>수개월~수년의 잠복기</b>(network reorganization) → 첫 발작 → 재발 → 염증물질 분비로 악순환(feed-forward) → 조절 안 되면 <b>난치성(refractory)</b>.
+      그래서 머리 다친 직후 발작은 <b>acute symptomatic</b>, 1년 뒤 발작이 진짜 <b>epilepsy</b>.
+    </div>
+  </section>
+
+  <!-- ── 3. 역학 ── -->
+  <section class="card" id="s3" data-search>
+    <h2><span class="num">3</span>역학 (Epidemiology)</h2>
+    <ul>
+      <li>유병률 <span class="key">전 세계 1,000명당 5~10명 (0.5~1%)</span> — 결코 드물지 않음. 국내 약 50만 명 추산</li>
+      <li>성별: 남자가 약간 더 높음. 연령: <b>양극단(신생아·노년기)</b>에서 호발 → 고령화로 노인 환자 증가</li>
+      <li>신경계질환 질병부담 <b>3위</b> (1 stroke, 2 편두통, 3 epilepsy, 4 치매)</li>
+      <li>사망률 일반인의 약 2배. <b>status epilepticus 동반 시 7배</b>, 약 4종 이상 사용(=조절 안 됨) 시 5배</li>
+      <li><span class="key">치료격차(treatment gap)</span> — 진단·발작이 있는데 제대로 치료 못 받는 비율: 전 세계 ~56%, <b>미국도 ~30%</b>. 사회적 낙인(stigma)이 큰 원인</li>
+    </ul>
+  </section>
+
+  <!-- ── 4. 발작 분류·양상 ── -->
+  <section class="card" id="s4" data-search>
+    <h2><span class="num">4</span>발작의 분류와 양상 (Semiology)</h2>
+    <p>최신 분류: <b>focal onset / generalized onset / unknown onset</b> → 각각 motor vs non-motor, 의식(awareness) 동반 여부로 세분.</p>
+
+    <div class="tbl"><table>
+      <thead><tr><th>옛 용어</th><th>새 용어 (현재)</th><th>특징</th></tr></thead>
+      <tbody>
+        <tr><td>Simple partial</td><td><b>Focal aware</b></td><td>의식 유지(말 대답·기억 가능). motor/non-motor</td></tr>
+        <tr><td>Complex partial</td><td><b>Focal impaired awareness</b></td><td>의식소실 아님(쓰러지지 않음). 반응·기억 못함 + <b>자동증(automatism)</b> + 사건 기억상실</td></tr>
+        <tr><td>Secondary GTC</td><td><b>Focal → bilateral tonic-clonic</b></td><td>국소에서 시작해 양측 대발작으로 진행</td></tr>
+        <tr><td>—</td><td><b>Absence (전반·non-motor)</b></td><td>모터 거의 없이 잠깐 멍(소아). 책 읽다 멈춤</td></tr>
+        <tr><td>—</td><td><b>Generalized motor</b></td><td>myoclonic(움찔), tonic(힘줌), tonic-clonic</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>오라(Aura)와 자동증(Automatism)</h3>
+    <ul>
+      <li><b>오라</b> = 전조처럼 보이지만 <b>이미 발작이 시작된 것</b>. 본인만 느낌(불빛 반짝, 삐 소리, 무서운 느낌, 명치서 치미는 느낌) → <span class="key">focal onset을 강력히 시사</span></li>
+      <li><b>자동증</b> = 정형화된 반복 동작. <u>입맛 다시기(가장 흔함)</u>, 손 만지작 = oroalimentary/hand automatism</li>
+      <li>Auto-motor type(주로 측두엽 origin) vs Hyper-motor type(주로 전두엽 origin, 온몸을 격하게)</li>
+    </ul>
+  </section>
+
+  <!-- ── 5. 진단 ── -->
+  <section class="card" id="s5" data-search>
+    <h2><span class="num">5</span>진단 (Diagnosis)</h2>
+    <ul>
+      <li><b>병력청취가 가장 중요</b> — 발작 양상만 잘 들어도 진단 가능. 단, 타입·증후군 분류엔 검사 필요</li>
+      <li><span class="key">뇌파(EEG)</span> = 기능적 검사. 발작파 나오면 진단·국소/전반 구분. <b>단 민감도 40~50%</b> → 안 나와도 배제 못함! 반복·입원 video-EEG로 ~90%까지↑</li>
+      <li><span class="key">MRI</span> = 구조적 검사. 원인병변(해마경화·이형성·종양·외상) 위치를 1mm까지. <b>EEG+MRI 반드시 함께</b></li>
+      <li>보조: PET(FDG) — MRI 정상인데 기능저하 잡아냄</li>
+    </ul>
+    <div class="box tip"><b>한 줄 정리:</b> EEG=어디서 어떻게 비정상 전기(기능) · MRI=무엇이 원인(구조). 발작파 “있으면” 강력한 마커, “없어도” 배제 불가.</div>
+  </section>
+
+  <!-- ── 6. 치료 ── -->
+  <section class="card" id="s6" data-search>
+    <h2><span class="num">6</span>치료 (Treatment)</h2>
+    <ul>
+      <li>목표 = <b>발작 완전 소실(seizure-free) + 정상 생활</b>. 약을 끊는 게 1차 목표가 아님</li>
+      <li>약물로 <span class="key">2/3가 조절</span>(신경과 질환 중 가장 잘 조절되는 편), 1/3은 난치성. <b>약 2종 실패하면 추가 약도 잘 안 들음 → 빨리 수술 고려</b></li>
+    </ul>
+
+    <h3>항발작약(ASM) — 4대 기전 클래스</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>기전 클래스</th><th>작용</th><th>대표 약물</th></tr></thead>
+      <tbody>
+        <tr><td><b>① 전압작동 이온채널</b></td><td>Na⁺/Ca²⁺ 채널 억제 (과흥분 차단)</td><td><b>카바마제핀</b>, 페니토인(현재 잘 안 씀)</td></tr>
+        <tr><td><b>② 신경전달물질 균형</b></td><td>글루타메이트(AMPA/NMDA) 차단 ↓ / GABA 강화 ↑</td><td>페람파넬(AMPA), 펠바메이트(NMDA), 벤조디아제핀·페노바르비탈(GABA작용), 비가바트린(GABA 분해효소 차단)</td></tr>
+        <tr><td><b>③ 시냅스 소포 방출</b></td><td>SV2A 단백 차단 → 신경전달물질 방출 ↓</td><td><b>레비티라세탐(케프라)</b>, 브리바라세탐</td></tr>
+        <tr><td><b>④ α2δ 리간드</b></td><td>Ca²⁺ 채널 subunit 차단 → 방출 ↓</td><td>가바펜틴, 프레가발린 <span class="tag">실제론 통증약으로 더 씀</span></td></tr>
+      </tbody>
+    </table></div>
+    <div class="box tip">전반 뇌전증에는 <b>T-type 칼슘채널</b>에 작용하는 약이 따로 유용. 고혈압약처럼 “클래스 줄기”로 이해하면 충분.</div>
+
+    <h3>비약물 치료</h3>
+    <ul>
+      <li><b>수술(절제)</b> — lobectomy / lesionectomy / hemispherectomy. <span class="key">측두엽(temporal) origin이 성적 최고</span>(특히 해마경화·양성종양). 피질이형성·교종은 성적 낮음<br>
+        <b>3대 조건:</b> ① 발생부위 명확 ② 절제 가능한 단일 국소 ③ 절제해도 중요기능 손상 없음</li>
+      <li><b>신경조절(neuromodulation)</b> — 미주신경자극(VNS), 심부뇌자극(DBS, 전시상핵). <b>완치 아닌 완화(palliative)</b>, 발작 ~50% 감소 + 기분 호전</li>
+      <li><b>케톤식이요법</b> — 주로 소아 난치성</li>
+    </ul>
+  </section>
+
+  <!-- ── 7. 응급처치 ── -->
+  <section class="card" id="s7" data-search>
+    <h2><span class="num">7</span>발작 응급처치 ⭐ (간호 핵심)</h2>
+    <div class="box warn">
+      <span class="label">🚑 3S 원칙</span>
+      <b>Stay</b>(곁에 머무름) · <b>Safe</b>(날카롭고 위험한 것 치우기) · <b>Side</b>(끝나면 측위로 분비물 처리).
+      <b>입에 아무것도 넣지 말 것</b>(흡인·치아·턱 손상 위험), 억지로 붙잡지 말 것(더 violent해짐).
+    </div>
+    <ul>
+      <li>응급처치가 필요한 건 <b>focal→bilateral tonic-clonic(GTC)</b>뿐. focal impaired awareness는 지켜만 보면 됨(산소·억제 불필요)</li>
+      <li>발작은 대부분 5분 미만(90%↑). <b>지속시간 분포가 이봉성</b>(약 3.6분 / 31분 두 피크)</li>
+    </ul>
+    <div class="box tip">
+      <span class="label">⏱ "5분 룰" — 시험·임상 핵심</span>
+      <b>5분을 넘기면</b> 30분(status epilepticus)까지 갈 위험↑ + 신경손상 위험 급증 → <b>적극 약물투여/응급</b>.
+      반대로 5분 내 1회로 끝나고 의식 회복되면 응급실 갈 필요 거의 없음.
+    </div>
+    <h3>응급약 (status / 발작 지속)</h3>
+    <ul>
+      <li>약물: 벤조디아제핀 계열. <b>로라제팜</b>(long-acting, 가장 선호) &gt; 미다졸람(수용성, IV 없을 때 IM 편리·ultra-short) / 디아제팜</li>
+      <li>투여경로 속도: <b>IV &gt; 비강(nasal) &gt; 협측(buccal) &gt; IM &gt; 직장(rectal) &gt; 경구</b></li>
+      <li>예방 투여는 무효 — <b>anti-epileptogenic 약은 없고 anti-seizure 약만 존재</b>. TBI 후 미리 줘도 결과 동일 → 발작 시작되면 투여</li>
+    </ul>
+  </section>
+
+  <!-- ── 오답·헷갈림 노트 ── -->
+  <section class="card quiz" id="quiz" data-search>
+    <h2><span class="num">？</span>오답·헷갈림 노트 <span class="tag">클릭하면 답 공개</span></h2>
+
+    <details><summary>Seizure 와 Epilepsy 는 어떻게 다른가?</summary>
+      <div class="ans">Seizure(발작)는 <b>1회성 증상/사건</b>. Epilepsy(뇌전증)는 <b>유발요인 없는 발작이 반복되는 만성 질환(상태)</b>. 발작 1번 했다고 뇌전증은 아니다.</div></details>
+
+    <details><summary>"하루에 두 번" 발작하면 뇌전증으로 진단할 수 있나?</summary>
+      <div class="ans">아니다. <b>24시간 이내 여러 번은 1회 에피소드</b>로 본다. <b>24시간 이상 간격</b>을 두고 2회 이상이어야 전통적 정의에 해당.</div></details>
+
+    <details><summary>Focal impaired awareness seizure = 의식소실(loss of consciousness)이다?</summary>
+      <div class="ans">❌ 아니다. <b>쓰러지지 않는다(collapse X)</b>. 의식이 ‘소실’이 아니라 ‘손상(impaired)’ — 반응을 적절히 못하고 나중에 기억을 못할 뿐. 의미 없이 "응응"거리는 건 awareness 아님.</div></details>
+
+    <details><summary>오라(aura)는 발작 ‘전’ 증상인가?</summary>
+      <div class="ans">❌ 전조처럼 느껴지지만 <b>이미 발작이 시작된 상태</b>(focal onset의 첫 단계). 그래서 focal onset을 강력히 시사한다.</div></details>
+
+    <details><summary>EEG에서 발작파가 안 나오면 뇌전증이 아니다?</summary>
+      <div class="ans">❌ 절대 아니다. 루틴 EEG 민감도는 <b>40~50%</b>. 안 나와도 배제 못함. 반대로 한 번이라도 “나오면” 강력한 마커. (반복·video-EEG로 검출률↑)</div></details>
+
+    <details><summary>EEG 와 MRI 의 역할 차이는?</summary>
+      <div class="ans"><b>EEG=기능적</b>(전기조절 장애 확인, 국소/전반 구분, 대략 위치) · <b>MRI=구조적</b>(원인병변 정확한 위치 1mm). 반드시 <b>함께</b> 본다.</div></details>
+
+    <details><summary>가바펜틴·프레가발린은 원래 무슨 약으로 개발됐나?</summary>
+      <div class="ans"><b>뇌전증약으로 개발</b>됐으나 항발작 효과는 약하고 <b>통증</b>이 좋아져 통증약으로 방향 전환. 기전은 α2δ(Ca²⁺ channel subunit) 리간드.</div></details>
+
+    <details><summary>난치성(refractory) 뇌전증 = 불치병이다?</summary>
+      <div class="ans">❌ 난치(難治)지만 <b>불치(不治)는 아니다</b>. 전체의 2/3는 약으로 조절되고, refractory도 수술·신경조절 등 대안이 있다.</div></details>
+
+    <details><summary>어떤 발작에 응급처치(산소·억제)가 필요한가?</summary>
+      <div class="ans"><b>focal → bilateral tonic-clonic(GTC)</b>에만. focal impaired awareness는 그냥 안전하게 지켜보면 되고, 억지로 붙잡으면 오히려 더 violent해진다.</div></details>
+
+    <details><summary>발작 환자 입에 설압자/손수건을 넣어야 하나?</summary>
+      <div class="ans">❌ 절대 금지. 흡인·치아·턱 손상 위험. <b>3S(Stay·Safe·Side)</b>만 기억. 위험물 치우고 끝나면 측위로 분비물 처리.</div></details>
+
+    <details><summary>왜 ‘5분’이 중요한가?</summary>
+      <div class="ans">발작 지속이 <b>5분을 넘으면</b> 30분(status epilepticus)까지 갈 위험과 <b>신경손상</b> 위험이 급증 → 적극 투약·응급. 대부분(90%↑)은 5분 내 종료.</div></details>
+
+    <details><summary>측두엽(temporal) 뇌전증 수술 성적은? 가장 흔한 자동증은?</summary>
+      <div class="ans">측두엽 origin이 <b>수술 성적 최고</b>(특히 해마경화·양성종양). 가장 흔한 자동증은 <b>입맛 다시기(oroalimentary)</b> + 손 만지작거림.</div></details>
+  </section>
+
+  <footer>
+    뇌전증 시험대비 정리 (샘플) · 강의 전사 + 강의자료 기반 · 본 문서는 학습 보조용입니다
+  </footer>
+</div>
+
+<script>
+  function toggleAll(open){
+    document.querySelectorAll('.quiz details').forEach(d=>d.open=open);
+  }
+  const search=document.getElementById('search');
+  search.addEventListener('input',()=>{
+    const q=search.value.trim().toLowerCase();
+    document.querySelectorAll('section[data-search]').forEach(sec=>{
+      const hit = !q || sec.textContent.toLowerCase().includes(q);
+      sec.classList.toggle('hidden',!hit);
+    });
+    // 검색 시 오답노트 자동 펼침
+    if(q) document.querySelectorAll('.quiz details').forEach(d=>{
+      d.open = d.textContent.toLowerCase().includes(q);
+    });
+  });
+</script>
+</body>
+</html>

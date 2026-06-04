@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stroke·TIA — 시험대비 정리</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="h-top">
+    <h1>Stroke · TIA — 병태생리·진단검사·치료</h1>
+    <span class="sub">2026.04.15 · 신경계 1주차 · 김태정 교수 &nbsp;|&nbsp; 강의 전사 + 강의안 통합</span>
+  </div>
+  <div class="controls">
+    <input id="search" placeholder="🔎 키워드 검색 (예: penumbra, tPA, NIHSS, nimodipine)…">
+    <button class="btn" onclick="toggleAll(true)">＋ 모두 펴기</button>
+    <button class="btn" onclick="toggleAll(false)">－ 모두 접기</button>
+    <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="home" href="index.html">← 전체 목록</a>
+
+  <nav class="toc"><b>목차</b>
+    <ol>
+      <li><a href="#s0">한눈에 보기</a></li>
+      <li><a href="#s1">뇌졸중이란 / 분류</a></li>
+      <li><a href="#s2">허혈성 뇌졸중 (기전)</a></li>
+      <li><a href="#s3">출혈성 뇌졸중 (ICH·SAH)</a></li>
+      <li><a href="#s4">TIA</a></li>
+      <li><a href="#s5">위험인자</a></li>
+      <li><a href="#s6">진단 (NIHSS·영상)</a></li>
+      <li><a href="#s7">치료</a></li>
+      <li><a href="#s8">간호 핵심</a></li>
+      <li><a href="#quiz">오답·헷갈림 노트</a></li>
+    </ol>
+  </nav>
+
+  <section class="card snapshot" id="s0" data-search>
+    <h2><span class="num">★</span>한눈에 보기</h2>
+    <ul>
+      <li><span class="t">정의</span> — 뇌혈관 원인의 갑작스러운 신경학적 결손이 <span class="key">24시간 이상 지속</span>(또는 24h 내 사망)</li>
+      <li><span class="t">분류</span> — 허혈성(뇌경색) <span class="key">85%</span> / 출혈성: ICH ~10%, SAH ~5%</li>
+      <li><span class="t">Time is Brain</span> — 뇌경색은 <span class="key">1분에 약 190만 뇌세포 사멸</span>. 발견·치료 시간이 예후 직결</li>
+      <li><span class="t">치료 핵심</span> — 허혈성: <span class="key">IV tPA(&lt;4.5h)</span> + 혈관내 재개통(EVT). ICH: 혈압강하. SAH: 코일/클립 + nimodipine</li>
+      <li><span class="t">간호 1순위</span> — 의심 시 <b>바이탈 + 혈당(BST)</b> 체크(저혈당 감별), 증상 발생시각(LNT) 확인</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s1" data-search>
+    <h2><span class="num">1</span>뇌졸중이란 / 분류</h2>
+    <ul>
+      <li><b>정의(WHO):</b> sudden onset neurological deficit of cerebrovascular cause, persists &gt;24h (or death within 24h)</li>
+      <li>국내 사망원인 <b>4위</b>, 연간 약 11만 명 신규 발생, 5년 재발률 17~42%</li>
+      <li>3개월 사망률: <b>뇌경색 3~7% / 뇌출혈 15~17%</b></li>
+    </ul>
+    <div class="tbl"><table>
+      <thead><tr><th>분류</th><th>비율</th><th>원인</th></tr></thead>
+      <tbody>
+        <tr><td><b>허혈성(뇌경색)</b></td><td>80~85%</td><td>혈관 폐색 → 혈류 차단. 평균 70대, 남&gt;여</td></tr>
+        <tr><td>ICH (뇌실질내출혈)</td><td>~10~15%</td><td>실질 내 혈관 파열. 60대 초중반</td></tr>
+        <tr><td>SAH (지주막하출혈)</td><td>~5%</td><td>주로 동맥류 파열. 50대</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="card" id="s2" data-search>
+    <h2><span class="num">2</span>허혈성 뇌졸중 (Ischemic stroke)</h2>
+    <div class="box tip">
+      <span class="label">⭐ Ischemic core vs Penumbra (급성기 치료 근거 — 별표 강조)</span>
+      <b>Core</b> = 이미 죽은 뇌세포(살릴 수 없음) · <b>Penumbra</b> = "기절한" 뇌(혈류 회복 시 살아남). core 작고 penumbra 크면 적극 재개통 → 효과. core만 크면 적극 치료해도 효과 적음.
+    </div>
+
+    <h3>⭐ 허혈성 기전 5분류 (이차예방 약물 결정에 직결)</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>기전</th><th>특징</th><th>병변 패턴</th></tr></thead>
+      <tbody>
+        <tr><td><b>Large artery atherosclerosis</b><br>(큰동맥죽경화증)</td><td>주요 뇌혈관 <b>50%↑ 협착/폐색</b></td><td>해당 혈관 영역. 보더존 인팍(혈역학성)도</td></tr>
+        <tr><td><b>Small vessel occlusion</b><br>(소혈관폐색)</td><td>관통혈관 폐색, 큰 혈관은 정상</td><td>뇌줄기·피질하, <b>지름 &lt;15mm 단일 병변</b></td></tr>
+        <tr><td><b>Cardioembolism</b><br>(심장성색전증)</td><td>심장 색전. <b>심방세동·판막질환</b>이 주원인</td><td>양측·여러 혈관영역 산재(혈관은 정상)</td></tr>
+        <tr><td><b>Other determined</b><br>(기타원인)</td><td>모야모야, 동맥박리(dissection), 암관련</td><td>—</td></tr>
+        <tr><td><b>Undetermined</b><br>(원인미결정)</td><td>negative(평가 정상)/2개 이상 원인/incomplete(평가 미완)</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="card" id="s3" data-search>
+    <h2><span class="num">3</span>출혈성 뇌졸중 (ICH · SAH)</h2>
+
+    <h3>ICH (뇌실질내출혈)</h3>
+    <ul>
+      <li>30일 사망률 <b>30~50%</b>(초기 높음). <b>첫 24시간에 혈종이 가장 커짐</b> → 이 시기 관리 중요</li>
+      <li>위험인자: <span class="key">고혈압(최다)</span>, 응고장애(항응고/항혈소판제, 간질환), 흡연·음주, <b>뇌아밀로이드혈관병(CAA)</b>(다발성 microbleed), AVM·해면상혈관종·모야모야</li>
+      <li><b>1차 손상</b> = 혈종 덩어리의 <b>mass effect</b>(→ 탈출/herniation) · <b>2차 손상</b> = RBC·헤모글로빈·철·사이토카인에 의한 <b>주변 부종·염증</b>(2~3일 뒤 악화)</li>
+    </ul>
+
+    <h3>SAH (지주막하출혈)</h3>
+    <ul>
+      <li><b>85% 동맥류 파열</b>, 10% 비동맥류 perimesencephalic. 호발 50~60세, case fatality 40~50%. 아시아(일본·한국)·여성↑(폐경 후 에스트로겐 보호 소실)</li>
+    </ul>
+    <div class="box warn">
+      <span class="label">⚠️ SAH 합병증 — 길게 봐야 하는 이유 (중환자 간호 핵심)</span>
+      <b>재출혈</b> 72h 내 8~22%(첫 6h에 50~90% 집중, 사망률↑) · <b>수두증</b> 20~30% · <b>혈관연축(vasospasm)</b> 3일 후 시작·<b>6~8일 peak</b>·2~3주 지속 · <b>지연성 뇌허혈(DCI)</b> 4~10일 ~30%.
+      → nimodipine 14~21일, 인텐시브 모니터링 필수.
+    </div>
+  </section>
+
+  <section class="card" id="s4" data-search>
+    <h2><span class="num">4</span>TIA (일과성허혈발작, 미니뇌졸중)</h2>
+    <ul>
+      <li><b>옛 정의(시간 기준):</b> 24시간 이내 회복 / <b>최신 정의(조직 기준):</b> 보통 1시간 내 회복 + <b>MRI에 허혈병변 없음</b></li>
+      <li>치료는 뇌경색과 동일. <b>무치료 시 3개월 내 뇌졸중 20%</b>, 위험은 <span class="key">첫 2일</span>이 가장 높음 → 잠깐 증상이어도 무조건 내원</li>
+    </ul>
+    <div class="box tip">
+      <span class="label">위험도 점수</span>
+      <b>ABCD2</b>(7점): Age·BP·Clinical(편마비/구음장애)·Duration·DM · <b>ABCD3-I</b>(13점): +이중 TIA, 영상(협착·병변). <b>Moderate 이상은 꼭 입원!</b>
+      <br>(참고: TGA·경련·편두통 등 stroke mimic과 감별 필요)
+    </div>
+  </section>
+
+  <section class="card" id="s5" data-search>
+    <h2><span class="num">5</span>위험인자</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>교정 불가</th><th>교정 가능</th></tr></thead>
+      <tbody>
+        <tr><td>나이(55세 후 10년마다 위험 2배), 가족력, 성별(남&gt;여, 단 고령은 여성↑)</td>
+        <td><b>고혈압·당뇨·이상지질혈증·심방세동</b>·흡연·음주·비만·운동부족·식습관</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box tip">교정 가능한 위험인자 조절만으로 <span class="key">최대 90% 예방 가능</span>.</div>
+  </section>
+
+  <section class="card" id="s6" data-search>
+    <h2><span class="num">6</span>진단</h2>
+    <h3>초급성기 초기 평가 (Critical Pathway)</h3>
+    <ul>
+      <li>① <b>ABC</b> + 바이탈 ② <b>병력청취(가장 중요)</b>: 증상 발생시각 <b>LNT</b>(last normal time) — sudden onset 여부 ③ 혈액검사: <span class="key">혈당(저혈당 반드시 감별)</span>, CBC(혈소판), 응고(PT-INR/aPTT), ECG, CXR</li>
+    </ul>
+    <h3>신경학적 증상 (88%가 얼굴·팔다리마비·언어장애로 발현)</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>대뇌반구(Hemispheric)</th><th>뇌간/소뇌(Brainstem/Cerebellum)</th></tr></thead>
+      <tbody>
+        <tr><td>구음장애, 반신마비/감각장애, 시야장애/주시편위, <b>실어증(좌측·우세반구)</b>, <b>무시증후군(우측)</b></td>
+        <td>현훈, 운동실조(ataxia), 구음장애, 반신마비, <b>연하장애</b>, 복시, 의식변화</td></tr>
+      </tbody>
+    </table></div>
+    <h3>NIHSS (중증도 척도)</h3>
+    <ul><li>15개 항목, <b>0~42점</b>. 높을수록 불량. <span class="key">&lt;4점 좋은 예후 / &gt;20점 나쁜 예후</span>. (의식·주시·시야·안면·팔다리·실조·감각·언어·구음·무시)</li></ul>
+    <h3>영상</h3>
+    <ul>
+      <li><b>CT(비조영)</b>: 출혈 배제, tPA 전 필수. early sign — insular ribbon 소실, lentiform 흐림, gray-white 소실. <b>Hyperdense artery sign</b>(혈전). <b>ASPECTS</b> 10점 만점, &lt;6 나쁜 예후</li>
+      <li><b>CTA</b>: 혈관폐색(LVO)·혈전제거술 후보 결정 · <b>CTP/perfusion</b>: core-penumbra mismatch</li>
+      <li><b>MRI DWI</b>: 급성 병변 <b>가장 민감</b>(30분 내 확산제한, 대부분 비가역) · <b>FLAIR</b>: 발생시간 추정(변화 있으면 6~8h↑) · MRA: 혈관</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s7" data-search>
+    <h2><span class="num">7</span>치료</h2>
+    <h3>① 허혈성 — 재개통(Reperfusion)</h3>
+    <div class="tbl"><table>
+      <thead><tr><th></th><th>IV 혈전용해(tPA, alteplase)</th><th>혈관내 재개통(EVT, 혈전제거)</th></tr></thead>
+      <tbody>
+        <tr><th>대상</th><td>모든 아형, <b>발생 &lt;4.5h</b>, 18세 이상</td><td><b>대혈관폐색(LVO)</b>: ICA/M1, NIHSS≥6, ASPECTS≥6</td></tr>
+        <tr><th>용법/창</th><td><b>0.9mg/kg</b>(10% bolus, 90% 60분), 최대한 빨리</td><td>발생 <b>6h</b> 내(perfusion mismatch면 <b>16~24h</b>까지, DAWN/DEFUSE-3)</td></tr>
+        <tr><th>혈압</th><td>투약 전 <b>&lt;185/110</b>, 투약 후 <b>&lt;180/105</b></td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <ul>
+      <li>tPA 안 하는 경우 급성기 혈압: <b>≥220/120이면 15% 강하</b>, &lt;220/120은 급성기 적극 강하 안 함</li>
+    </ul>
+    <h3>② 허혈성 — 이차예방</h3>
+    <ul>
+      <li><b>비심인성:</b> 항혈소판제(아스피린·클로피도그렐·실로스타졸·트리플루잘). LAA는 단기(30~90일) <b>이중항혈소판(DAPT)</b></li>
+      <li><b>심인성(AF):</b> 항응고제 — 비판막성 <b>DOAC</b>(다비가트란·리바록사반·아픽사반·에독사반), 판막성 <b>와파린</b></li>
+      <li><b>암관련:</b> LMWH(달테파린/에녹사파린) 또는 DOAC</li>
+    </ul>
+    <h3>③ ICH 치료</h3>
+    <ul>
+      <li><b>혈압강하:</b> SBP 150~220이면 목표 <b>SBP ~140(130~150)</b>, 2시간 내 시작(INTERACT-2/ATACH-2). 지나친 강하는 부작용</li>
+      <li><b>뇌압조절:</b> head up 30°, 진정(remifentanil/precedex), <b>삼투요법</b>(mannitol 0.5~1.5g/kg, osmolar gap &lt;55 / hypertonic saline), EVD(수두증), ICP 모니터링</li>
+      <li><b>수술:</b> 소뇌 ICH(≥15ml·뇌간압박), 최소침습수술(MIS, 천막상 &gt;20~30ml & GCS 5~12)</li>
+    </ul>
+    <h3>④ SAH 치료</h3>
+    <ul>
+      <li>동맥류 처치: <b>코일색전술 / 클립결찰</b></li>
+      <li><b>혈관연축·DCI 예방:</b> <span class="key">nimodipine 60mg 1일 6회 × 21일</span></li>
+      <li>혈압: <b>SBP &lt;160</b>(과도하면 재출혈), euvolemia 유지(과거 Triple-H의 hypervolemia는 효과 없어 지양), 저나트륨혈증(~50%) 교정</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s8" data-search>
+    <h2><span class="num">8</span>간호 핵심 (실무 포인트)</h2>
+    <ul>
+      <li>의심 시 <b>바이탈 + BST(혈당)</b> 동시 체크 — 저혈당성 stroke mimic 감별</li>
+      <li>증상 <b>발생시각(LNT)</b>, 증상 종류, 직전 이벤트(낙상→외상성 출혈?, 약물·진정) 파악</li>
+      <li>tPA 투약 전후 <b>혈압 목표</b> 엄수, 출혈징후 모니터링</li>
+      <li><b>다비가트란은 L-tube 투약 불가</b> (캡슐 개봉 시 흡수↑ 위험)</li>
+      <li>재활은 <b>초기 3개월</b>이 결정적, 6개월째 기능평가(mRS)·장애진단</li>
+      <li>합병증(폐렴·UTI·욕창)이 1년 사망률을 높임 → 예방 간호 중요</li>
+    </ul>
+  </section>
+
+  <section class="card quiz" id="quiz" data-search>
+    <h2><span class="num">？</span>오답·헷갈림 노트 <span class="tag">클릭하면 답 공개</span></h2>
+
+    <details><summary>Ischemic core 와 penumbra 중 치료의 표적은?</summary>
+      <div class="ans"><b>Penumbra</b>(기절한 뇌). core는 이미 죽어 못 살림. penumbra가 크고 core가 작을 때 재개통 치료 효과가 크다.</div></details>
+
+    <details><summary>"양측 여러 혈관영역에 산재한 병변 + 뇌혈관은 정상" → 어떤 기전?</summary>
+      <div class="ans"><b>Cardioembolism(심장성색전)</b>. 심방세동·판막질환을 찾아야 한다. (한쪽 영역만이면 large artery atherosclerosis)</div></details>
+
+    <details><summary>지름 1.5cm 미만 단일 병변, 큰 혈관은 정상 → ?</summary>
+      <div class="ans"><b>Small vessel occlusion(소혈관폐색)</b>. 관통혈관 폐색, 뇌줄기·피질하에 호발.</div></details>
+
+    <details><summary>SAH 후 혈관연축의 시점은?</summary>
+      <div class="ans"><b>3일 후 시작 → 6~8일 peak → 2~3주 지속</b>. 그래서 nimodipine을 14~21일 투여하고 길게 모니터링.</div></details>
+
+    <details><summary>ICH의 1차 손상과 2차 손상의 차이는?</summary>
+      <div class="ans"><b>1차</b>=혈종 덩어리의 mass effect(부피). <b>2차</b>=RBC·헤모글로빈·철·사이토카인에 의한 주변 부종·염증(2~3일 뒤 악화). ICH는 안 커졌는데 부종으로 나빠지는 경우가 2차 손상.</div></details>
+
+    <details><summary>tPA의 시간 창과 용량은?</summary>
+      <div class="ans">발생 <b>4.5시간 이내</b>, <b>0.9mg/kg</b>(10% bolus 후 90%를 60분에 걸쳐). 투약 전 혈압 &lt;185/110.</div></details>
+
+    <details><summary>혈관내 재개통(EVT)은 몇 시간까지 가능한가?</summary>
+      <div class="ans">기본 <b>6시간</b>, 단 perfusion core-penumbra mismatch가 있으면 <b>16~24시간</b>까지(DAWN/DEFUSE-3). 대혈관폐색(LVO) 대상.</div></details>
+
+    <details><summary>허혈성과 ICH의 급성기 혈압 목표는 반대다?</summary>
+      <div class="ans">맞다. <b>허혈성</b>은 급성기에 혈압을 잘 안 낮춤(≥220/120일 때만 15%↓). <b>ICH</b>는 적극적으로 <b>SBP ~140</b>로 강하.</div></details>
+
+    <details><summary>NIHSS 점수 해석: 3점 / 24점?</summary>
+      <div class="ans"><b>&lt;4점 = 좋은 예후</b>, <b>&gt;20점 = 나쁜 예후</b>. 총 0~42점, 15항목.</div></details>
+
+    <details><summary>다비가트란을 L-tube로 줘도 되나?</summary>
+      <div class="ans">❌ <b>불가</b>. (간호 시험 포인트) 다른 DOAC·와파린과 구분.</div></details>
+
+    <details><summary>TIA 환자, 증상 다 좋아졌으니 집에 가도 되나?</summary>
+      <div class="ans">❌ <b>첫 2일 내 재발 위험 최고</b>, 3개월 내 20% 뇌졸중. Moderate 이상은 입원. 잠깐이어도 무조건 내원.</div></details>
+
+    <details><summary>DWI와 FLAIR의 역할 차이는?</summary>
+      <div class="ans"><b>DWI</b>=급성 병변 가장 민감(30분 내 확산제한). <b>FLAIR</b>=발생시간 추정(FLAIR 변화 있으면 6~8h 이상 경과 시사). 둘의 mismatch로 시간 미상 환자 치료 결정.</div></details>
+  </section>
+
+  <footer>Stroke·TIA 시험대비 · 김태정 교수(2026.04.15) · 강의 전사 + 강의안 기반 · 학습 보조용</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
