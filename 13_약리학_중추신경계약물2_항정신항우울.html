@@ -10,10 +10,10 @@
 <header>
   <div class="h-top">
     <h1>중추신경계 약물 II — 항정신병약물 · 항우울제</h1>
-    <span class="sub">2026.05.27 · 약리학 13주차 · 장선주 교수 &nbsp;|&nbsp; 강의안(PDF) 기반</span>
+    <span class="sub">2026.05.27 · 약리학 13주차 · 장선주 교수 &nbsp;|&nbsp; 🎙️ 강의 전사 기반(녹화 94분)</span>
   </div>
   <div class="controls">
-    <input id="search" placeholder="🔎 검색 (예: EPS, clozapine, NMS, SSRI, 티라민)…">
+    <input id="search" placeholder="🔎 검색 (예: EPS, clozapine, 자가수용체, 골딜락, CATIE, 티라민)…">
     <button class="btn" onclick="toggleAll(true)">＋ 모두 펴기</button>
     <button class="btn" onclick="toggleAll(false)">－ 모두 접기</button>
     <button class="btn" onclick="window.print()">🖨 인쇄/PDF</button>
@@ -23,17 +23,19 @@
 <div class="wrap">
   <a class="home" href="index.html">← 전체 목록</a>
 
-  <div class="box tip" style="margin-bottom:18px">ℹ️ 이 강의는 <b>강의 녹음/전사가 없어 강의안(PDF) 텍스트만으로</b> 정리했습니다(그림 슬라이드 다수라 교수님 구두 설명은 미반영). 핵심 개념 위주로 구성.</div>
+  <div class="box tip" style="margin-bottom:18px">🎙️ 이 정리는 <b>강의 녹화 전사(2026.05.27)</b>를 기반으로 보완했습니다(이전 PDF 버전 → 강의 구두 설명 통합). <b>🎙️ 표시 = 교수님이 강의에서 구두로 강조한 내용</b>, <b class="key">형광펜</b> = 기전 이해의 핵심 고리. 교수님은 "<b>약의 작용기·부작용기만 알면 부작용을 일일이 외울 필요가 없다</b>"는 기전 중심 접근을 강조하셨습니다.</div>
 
   <nav class="toc"><b>목차</b>
     <ol>
       <li><a href="#s0">한눈에 보기</a></li>
-      <li><a href="#s1">도파민 기초·경로</a></li>
-      <li><a href="#s2">항정신병약물 분류</a></li>
-      <li><a href="#s3">⭐경로별 증상·EPS</a></li>
-      <li><a href="#s4">⭐비정형 개별 약물</a></li>
-      <li><a href="#s5">⭐NMS(응급)</a></li>
-      <li><a href="#s6">항우울제</a></li>
+      <li><a href="#exam">🎯 교수 시험 힌트</a></li>
+      <li><a href="#s1">도파민 기초·경로·자가수용체</a></li>
+      <li><a href="#s2">분류 & 역사(우연의 발견)</a></li>
+      <li><a href="#s3">⭐정형약물 작용기→부작용 예측</a></li>
+      <li><a href="#s4">⭐EPS & 탈억제 3기전</a></li>
+      <li><a href="#s5">⭐비정형(SDA)·파셜효현제·개별약물</a></li>
+      <li><a href="#s6">⭐NMS(응급)</a></li>
+      <li><a href="#s7">⭐항우울제(자가수용체 포함)</a></li>
       <li><a href="#quiz">오답·헷갈림 노트</a></li>
     </ol>
   </nav>
@@ -41,74 +43,136 @@
   <section class="card snapshot" id="s0" data-search>
     <h2><span class="num">★</span>한눈에 보기</h2>
     <ul>
-      <li><span class="t">조현병</span> — 도파민 <b>과다</b>(중뇌-변연계) → D2 차단이 치료의 기본</li>
-      <li><span class="t">세대</span> — 1세대(정형, 순수 D2 차단) / 2세대(비정형, <b>SDA</b> 세로토닌-도파민 길항) / 3세대(부분효현제 aripiprazole)</li>
-      <li><span class="t">EPS</span> — D2 차단의 대표 부작용(파킨슨증·좌불안석·급성근긴장증). 비정형은 EPS 적음</li>
-      <li><span class="t">응급</span> — <b>NMS(악성증후군)</b>: 고열·근경직·CPK↑ → 즉시 중단</li>
-      <li><span class="t">항우울제</span> — 효과 발현 <b>2~3주</b>. TCA / SSRI / SNRI / MAOI / 기타</li>
+      <li><span class="t">조현병</span> — 중뇌-변연계 도파민 <b>과다</b>(양성증상) → D2 차단이 치료의 기본</li>
+      <li><span class="t">D2 차단의 양면</span> — 한 약이 <b>4개 도파민 경로</b>를 다 때림 → 치료효과 + EPS·프로락틴↑ 부작용 <b>동시</b>(🎯시험핵심)</li>
+      <li><span class="t">세대</span> — 1세대(정형, 순수 D2 차단) / 2세대(비정형 <b>SDA</b>, 세로토닌-도파민 길항) / 3세대(부분효현제 aripiprazole=골딜락)</li>
+      <li><span class="t">EPS</span> — D2 차단으로 ACh 탈억제 → 파킨슨증·좌불안석·급성근긴장증. 비정형은 EPS 적음</li>
+      <li><span class="t">응급</span> — <b>NMS</b>: 고열·근경직·CPK↑ → 즉시 중단</li>
+      <li><span class="t">항우울제</span> — 효과 발현 <b>2~4주</b>(수용체 적응). TCA/SSRI/SNRI/MAOI/<b>α2 자가수용체 길항(mirtazapine)</b>/NDRI/케타민</li>
     </ul>
+  </section>
+
+  <section class="card exam" id="exam" data-search>
+    <h2><span class="num">🎯</span>교수 시험 힌트 <span class="tag">강의 말미 직접 언급</span></h2>
+    <div class="box tip">🎙️ 장선주 교수님이 강의 끝에 "제가 시험 문제를 낸다면…"이라며 <b>직접 짚어주신 출제 포인트</b>입니다. 객관식을 내더라도 <b>이 범위 안에서</b> 출제하겠다고 하셨고, "주관식이 더 쉬울 수 있다"고도 하셨습니다.</div>
+    <ul>
+      <li><span class="star">주관식 후보 ①</span> — <b>약물유발 파킨소니즘이 들어 있는 부분</b>(= D2 차단이 4개 도파민 경로에 일으키는 결과 / EPS 기전). <i>"이 부분이 제일 중요할 것 같다."</i> → <a href="#s4">§EPS·탈억제</a></li>
+      <li><span class="star">주관식 후보 ②</span> — <b>항우울제에서 자가수용체(autoreceptor)를 길항(antagonism)하면 어떤 효과가 나오는가</b>(= α2 자가수용체 길항 → NE·세로토닌 방출↑, <b>mirtazapine</b>). <i>"이걸 집중적으로 공부하세요."</i> → <a href="#s7">§항우울제</a></li>
+    </ul>
+    <div class="box warn">
+      <span class="label">⚠️ 그 외 "중요합니다 / 꼭 기억하세요"로 강조한 것</span>
+      ① <b>SDA(세로토닌-도파민 길항)가 EPS를 줄이는 기전</b> — "이게 이해되면 한 시간 설명이 다 끝나는 것" &nbsp;·&nbsp; ② EPS 3종(급성 근긴장증·약물유발 파킨슨증·좌불안석) &nbsp;·&nbsp; ③ <b>TD는 예방만이 답</b> &nbsp;·&nbsp; ④ <b>clozapine = 무과립구증</b>(국가고시 단골)
+    </div>
   </section>
 
   <section class="card" id="s1" data-search>
-    <h2><span class="num">1</span>도파민 기초 & 경로</h2>
+    <h2><span class="num">1</span>도파민 기초 & 경로 & 자가수용체</h2>
     <ul>
-      <li>생성: 티로신 → DOPA → <b>도파민</b>(DDC). 제거: <b>재흡수 펌프 + MAO·COMT 분해</b></li>
-      <li>수용체: D1~D5, 시냅스전 자가수용체(autoreceptor)</li>
+      <li>생성: 티로신 → DOPA → <b>도파민</b>. 제거: <b>재흡수 펌프 + MAO·COMT 분해</b></li>
+      <li>수용체: D1~D5(정신과 핵심은 <b>D2</b>), 시냅스전 <b>자가수용체(autoreceptor)</b></li>
     </ul>
     <div class="tbl"><table>
-      <thead><tr><th>도파민 경로</th><th>기능 / 의미</th></tr></thead>
+      <thead><tr><th>도파민 경로</th><th>조현병에서 상태 / D2 차단 시 결과</th></tr></thead>
       <tbody>
-        <tr><td><b>중뇌-변연계(mesolimbic)</b></td><td>양성증상(+) — 도파민 과다 → <b>D2 차단으로 호전</b></td></tr>
-        <tr><td><b>중뇌-피질(mesocortical)</b></td><td>음성증상·인지 — 도파민 부족 → D2 차단 시 악화 우려</td></tr>
-        <tr><td><b>흑질-선조체(nigrostriatal)</b></td><td>운동 — D2 차단 시 <b>EPS</b></td></tr>
-        <tr><td><b>결절-누두부(tuberoinfundibular)</b></td><td>프로락틴 조절 — D2 차단 시 <b>프로락틴↑</b></td></tr>
+        <tr><td><b>중뇌-변연계(mesolimbic)</b></td><td>도파민 <b>과잉</b> → 양성증상(환청·망상). <b>D2 차단으로 호전</b>(+보상·쾌락↓)</td></tr>
+        <tr><td><b>중뇌-피질(mesocortical)</b></td><td>도파민 <b>부족</b> → 음성증상·인지저하. D2 차단 시 <b>더 악화</b></td></tr>
+        <tr><td><b>흑질-선조체(nigrostriatal)</b></td><td>정상 → D2 차단 시 <b>EPS</b>(운동부작용)</td></tr>
+        <tr><td><b>결절-누두(tuberoinfundibular)</b></td><td>정상 → D2 차단 시 <b>프로락틴↑</b>(여성 무월경 / 남성 여성형유방·유즙분비)</td></tr>
       </tbody>
     </table></div>
+    <div class="box tip">🎙️ <b>자가수용체(autoreceptor) 개념 — 시험 힌트 ②의 토대</b><br>
+    시냅스전 자가수용체는 <b>음성 되먹임(negative feedback)</b> 스위치다.<br>
+    • 자가수용체에 <b>효현제(agonist)</b>가 붙으면 → "그만 나와" → 신경전달물질 방출 <b>↓</b><br>
+    • 자가수용체에 <b class="key">길항제(antagonist)</b>가 붙으면 → 되먹임이 깨짐 → 방출 <b>↑</b><br>
+    이 원리가 항우울제 <b>mirtazapine(α2 자가수용체 길항 → NE·세로토닌↑)</b>에 그대로 쓰인다.</div>
   </section>
 
   <section class="card" id="s2" data-search>
-    <h2><span class="num">2</span>항정신병약물 분류</h2>
+    <h2><span class="num">2</span>분류 & 역사 — "우연의 발견"</h2>
     <ul>
-      <li><b>1세대(정형, typical):</b> 순수 <b>D2 길항제</b>(neuroleptics). chlorpromazine(1952 최초), haloperidol. EPS·프로락틴↑ 많음</li>
-      <li><b>2세대(비정형, atypical):</b> <b>SDA</b>(serotonin-dopamine antagonist, D2+5HT2A 차단). EPS 적고 음성증상·인지 개선</li>
-      <li><b>3세대:</b> <b>aripiprazole</b> — D2·5HT1A <b>부분효현제(partial agonist)</b>, dopamine-serotonin stabilizer</li>
+      <li><b>1세대(정형, typical):</b> 순수 <b>D2 길항제</b>(neuroleptics='신경 늘어뜨림'). chlorpromazine(1952), haloperidol. EPS·프로락틴↑ 많음</li>
+      <li><b>2세대(비정형, atypical):</b> <b>SDA</b>(serotonin-dopamine antagonist, D2+5HT2A 차단). 기준점 = <b>clozapine</b>. EPS 적고 음성증상·인지 개선</li>
+      <li><b>3세대:</b> <b>aripiprazole</b> — D2·5HT1A <b>부분효현제(partial agonist)</b>, 도파민-세로토닌 안정제</li>
     </ul>
-    <div class="box tip">역사: chlorpromazine 도입 → 입원기간 단축·<b>탈수용소화(deinstitutionalization)</b>. CPZ 구조변형 중 imipramine → TCA(항우울제) 우연 발견.</div>
+    <div class="box tip">🎙️ <b>정신약물학의 시작 = 우연</b><br>
+    • <b>chlorpromazine</b>: 본래 <b>마취유도제(딸꾹질 치료에도 씀, 상품명 쏘라진/세파민)</b>로 개발 → 조현병 환자에게 우연히 효과 → 1954 FDA 승인. 입원기간 단축·<b>탈원화(deinstitutionalization)</b> → 지역사회 복귀.<br>
+    • <b>TCA(항우울제)</b>: CPZ를 모태로 항정신병약 만들려다 → 정신병엔 효과 없고 <b>우울이 개선</b> → 우연히 탄생.<br>
+    • <b>MAOI</b>: <b>결핵약(isoniazid 계열)</b> 개발 중 우연히 우울 호전 → 항우울제로.<br>
+    ("전형=정형=고전=전통적" 모두 같은 말)</div>
   </section>
 
   <section class="card" id="s3" data-search>
-    <h2><span class="num">3</span>⭐ EPS (추체외로증상)</h2>
-    <ul>
-      <li><b>① 약물유발 파킨슨증(pseudoparkinsonism):</b> 안정 시 진전·근경직·무운동·무표정·종종걸음</li>
-      <li><b>② 좌불안석증(akathisia):</b> 가만히 못 있는 안절부절</li>
-      <li><b>③ 급성 근긴장증(acute dystonia):</b> 갑작스러운 근육수축</li>
-    </ul>
-    <div class="box warn">
-      <span class="label">⚠️ 지연성 운동이상증 (Tardive dyskinesia, TD)</span>
-      반복적·불수의적 상동운동. <b>수용체 upregulation</b>이 원인 추정. <b>뚜렷한 치료법 없음</b>(Vit E, clozapine 시도).
-    </div>
-    <div class="box tip">비정형(SDA)이 EPS가 적은 이유: <b>5HT2A 차단 → 흑질선조체·결절누두부 도파민 뉴런 탈억제</b>(도파민 방출 회복) → EPS·프로락틴↑ 감소.</div>
+    <h2><span class="num">3</span>⭐ 정형약물 작용기 → 부작용 예측 <span class="tag">기전으로 외우기</span></h2>
+    <div class="box tip">🎙️ 교수님 핵심 메시지: <b>"D2만 차단하는 깔끔한 약을 원했지만, 약은 화합물이라 원치 않은 작용기들이 붙는다."</b> CPZ·haloperidol은 D2 외에 <b>α1·M1·H1·5HT</b>를 같이 차단 → 각 수용체 차단의 결과를 알면 부작용이 그대로 예측된다.</div>
+    <div class="tbl"><table>
+      <thead><tr><th>차단하는 수용체</th><th>예측되는 부작용 (🎙️ 강의 비유)</th></tr></thead>
+      <tbody>
+        <tr><td><b>D2</b>(도파민)</td><td>4경로 효과 — 양성증상↓ + 음성증상 악화 + <b>EPS</b> + <b>프로락틴↑</b></td></tr>
+        <tr><td><b>α1</b>(노르에피네프린)</td><td>말초혈관 확장 → <b>기립성(체위성) 저혈압·낙상</b>. <b>누웠다 일어날 때·목욕 주의, spine/sit BP 측정</b>. (haloperidol 주사 특히 주의)</td></tr>
+        <tr><td><b>M1</b>(무스카린=ACh)</td><td><b>항콜린 부작용</b>: 입마름·변비·시야흐림·인지/집중력 저하. 🎙️ <b>"살충제의 반대"</b>(살충제=ACh↑로 분비 폭발 → 항콜린=분비 바짝 마름)</td></tr>
+        <tr><td><b>H1</b>(히스타민)</td><td><b>체중증가·졸림</b>(항히스타민제 먹은 것과 동일). "정신과 약 먹으면 살찐다"는 사실</td></tr>
+        <tr><td><b>5HT2C + H1</b> 동반</td><td>🎙️ <b class="key">식욕 폭발 → 체중 어마어마하게 증가</b>(40kg→80kg 사례). clozapine·olanzapine</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box tip">예: <b>haloperidol</b>(얀센, 특허만료로 ~30원으로 매우 저렴) = 강한 D2 차단 + 큰 α1 차단 → 할돌 주사 시 <b>기립성 저혈압 각별 주의</b>.</div>
   </section>
 
   <section class="card" id="s4" data-search>
-    <h2><span class="num">4</span>⭐ 비정형 항정신병약물 — 개별 특징</h2>
-    <div class="tbl"><table>
-      <thead><tr><th>약물</th><th>특징적 포인트</th></tr></thead>
-      <tbody>
-        <tr><td><b>Clozapine</b></td><td><b>최고 효능 + 최고 부작용</b>. <b>무과립구증(agranulocytosis) 0.5~2% → 매주 CBC</b>, 경련(600mg↑ 5%), 침흘림(sialorrhea), 체중증가, 기립성저혈압. <b>TD·자살위험·난치성</b>에 사용</td></tr>
-        <tr><td><b>Olanzapine</b></td><td><b>체중증가</b>↑, 프로락틴↑ 적음, <b>양극성장애 1차</b>, 인지개선</td></tr>
-        <tr><td><b>Quetiapine</b></td><td>체중증가, <b>백내장</b>(콜레스테롤 합성 영향), 기분장애에 효과</td></tr>
-        <tr><td><b>Risperidone</b></td><td><b>고용량에서 typical처럼 EPS</b>, 프로락틴↑, LAI(Consta) 장기지속주사</td></tr>
-        <tr><td><b>Paliperidone</b></td><td>risperidone 활성대사체, LAI(Sustenna)</td></tr>
-        <tr><td><b>Ziprasidone</b></td><td><b>체중증가 거의 없음</b>, <b>QTc 연장(torsade 위험)</b>, SRI/NRI 작용(항우울·항불안)</td></tr>
-        <tr><td><b>Aripiprazole</b></td><td>D2·5HT1A <b>부분효현제</b>(안정제), 부작용 적은 편</td></tr>
-      </tbody>
-    </table></div>
-    <div class="box tip"><b>QTc</b>: &gt;450ms 잠재위험, &gt;500ms 부정맥·돌연사 위험(torsade de pointes). 심박수 보정값(c=correction).</div>
+    <h2><span class="num">4</span>⭐ EPS & 탈억제(disinhibition) 3기전</h2>
+    <div class="box tip">🎯 <b>주관식 후보 ① 영역</b> — "약물유발 파킨소니즘이 들어 있는 부분이 제일 중요." 핵심은 <b>D2 차단이 정상이던 경로의 균형을 깨서 부작용을 만드는 과정</b>이다.</div>
+    <h3>EPS 3종 (꼭 기억)</h3>
+    <ul>
+      <li><b>① 급성 근긴장증(acute dystonia):</b> 갑작스러운 근육수축</li>
+      <li><b>② 약물유발 파킨슨증(drug-induced/pseudo-parkinsonism):</b> 안정 시 진전·근경직·무운동·<b>마스크드 페이스·침흘림</b>(진짜 파킨슨증과 동일 양상)</li>
+      <li><b>③ 좌불안석증(akathisia):</b> 가만히 못 있고 복도를 계속 서성임 → 환자 "운동한다"는 말에 속지 말 것</li>
+    </ul>
+    <div class="box tip">🎙️ <b>D2 차단이 일으키는 탈억제 3가지 — 강의 최대 강조</b><br>
+    평소 도파민은 여러 대상을 <b>억제(브레이크)</b> 중. D2를 차단하면 그 브레이크가 풀린다(탈억제).<br>
+    <b>① 프로락틴 탈억제</b> — 도파민→프로락틴 억제. D2 차단 → 프로락틴 확↑(무월경·여성형유방·갈락토리아)<br>
+    <b>② 아세틸콜린 탈억제</b> — 흑질선조체에서 도파민→ACh 억제. D2 차단 → <b class="key">ACh가 쏟아짐 → EPS(특히 좌불안석)</b><br>
+    <b>③ (치료기전) 세로토닌 차단 → 도파민 탈억제</b> — 세로토닌은 도파민을 억제. SDA가 5HT2A를 차단하면 도파민이 풀려 EPS가 <b>줄어듦</b>(§5)</li></div>
+    <div class="box warn">
+      <span class="label">⚠️ EPS 처치 — 약의 부작용을 약으로 막는다</span>
+      EPS(특히 akathisia)는 ACh 탈억제가 원인 → 🎙️ <b>항콜린제(anticholinergics)를 투여</b>해 ACh를 띄워내고 균형을 되돌린다. 이 부작용은 <b>내성이 빨리 생겨 비교적 빨리 사라짐</b>.
+    </div>
+    <div class="box warn">
+      <span class="label">⚠️ 지연성 운동이상증 (Tardive dyskinesia, TD)</span>
+      EPS의 연장. 도파민을 오래 차단 → 수용체 <b>upregulation(개수↑)</b> → 보통 <b>~6개월 후</b> 작은 도파민에도 과대반응. <b>입 오물오물·혀 운동·몸통 헐링무브먼트</b> 등 불수의 상동운동. 🎙️ <b>한 번 생기면 치료법 없음 → 예방만이 답</b>. 생기면 <b>무조건 clozapine으로 교체</b>.
+    </div>
   </section>
 
   <section class="card" id="s5" data-search>
-    <h2><span class="num">5</span>⭐ 신경이완제 악성증후군 (NMS)</h2>
+    <h2><span class="num">5</span>⭐ 비정형(SDA)·파셜효현제 & 개별약물</h2>
+    <div class="box tip">🎙️ <b>비정형(SDA)이 EPS를 줄이는 기전 — "이게 이해되면 한 시간 설명이 다 끝난다"</b><br>
+    세로토닌은 평소 도파민을 억제한다. 비정형약물은 D2도 차단하지만 <b>5HT2A도 같이 차단</b> → 정상경로(흑질선조체·결절누두)에서 도파민이 <b>탈억제</b>되어 풀려나옴 → D2 차단분과 <b>평형</b> → EPS·프로락틴↑ 감소. 중뇌피질에서도 도파민이 풀려 <b>음성증상·인지 개선</b>. (정형=한 번 붙으면 안 떨어짐 / 비정형=유연하게 치고 빠짐)</div>
+    <h3>3세대 — 도파민 부분효현제(골딜락)</h3>
+    <div class="box tip">🎙️ <b>aripiprazole(아빌리파이, 오츠카)</b> = <b>"골딜락(Goldilocks)"</b> 마케팅. 도파민이 <b>많은 곳에선 차단제</b>처럼, <b>적은 곳에선 효현제</b>처럼 작용 → "너무 뜨겁지도 차갑지도 않은" 적정 온도. 4경로 모두를 정상화(부작용↓ + 음성증상·보상결핍까지 해결). 세로토닌에도 부분효현. <span class="en">한때 세계 매출 1위, 디지털 복약추적 '아빌리파이 마이사이트'(2017)는 감시 논란으로 3년 만에 중단.</span></div>
+    <div class="tbl"><table>
+      <thead><tr><th>약물</th><th>특징적 포인트</th></tr></thead>
+      <tbody>
+        <tr><td><b>Clozapine</b></td><td>🎙️ <b>최고 효능 + 최고 부작용</b>(가장 화려한 부작용기). <b>무과립구증(agranulocytosis)</b>: 기전 미상(대사물의 골수독성 추정), 예측 어려움 → <b>매주 CBC/ANC 추적(~18주)</b>. 경련(고용량), <b class="key">변비→일레우스·장절제까지(M1 차단, 빨갛게 강조)</b>, 침흘림, 체중증가(5HT2C+H1). <b>TD·자살위험·난치성에 사용</b></td></tr>
+        <tr><td><b>Olanzapine</b></td><td><b>체중증가</b>↑↑(5HT2C+H1), 프로락틴↑ 적음, 양극성장애 1차, 인지개선</td></tr>
+        <tr><td><b>Quetiapine</b></td><td>🎙️ <b>소량(25~50mg)은 수면유도/진정</b>(타과·섬망에도 사용 → 환자에게 "정신병 약 아니다" 선제 설명 필요), 고용량은 항정신병. 백내장, 기분장애</td></tr>
+        <tr><td><b>Risperidone</b></td><td><b>고용량에서 typical처럼 EPS</b>, 프로락틴↑, LAI(Consta)</td></tr>
+        <tr><td><b>Paliperidone</b></td><td>risperidone 활성대사체, LAI(Sustenna)</td></tr>
+        <tr><td><b>Ziprasidone</b></td><td><b>체중증가 거의 없음</b>, <b>QTc 연장(torsade 위험)</b></td></tr>
+        <tr><td><b>Aripiprazole</b></td><td>D2·5HT1A <b>부분효현제</b>(골딜락·안정제), 부작용 적은 편</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box warn">
+      <span class="label">⚠️ QTc 연장 / Torsades — 🎙️ 돌연사 기전(강의 실제 경험담)</span>
+      항정신병약은 <b>지용성+양이온</b>이라 심장 <b>재분극(phase 3) K⁺ 채널에 편승</b> → K⁺ 배출 차단 → <b>QT 연장 → V-tach/torsades</b>. <b>여성은 baseline QT가 길어 위험↑</b>. 약 복용 정신과 환자의 돌연사 원인일 수 있어 <b>ECG 모니터링 자주</b>. (QTc &gt;450ms 잠재위험, &gt;500ms 돌연사 위험)
+    </div>
+    <h3>제형 & 순응도</h3>
+    <ul>
+      <li>🎙️ <b>설하속용정</b>(혀밑 즉시 용해, 약 숨김 방지) / <b>LAI·디포(depot) 주사</b>: 근육에 저장 후 서서히 방출 → <b>2주·1달·3달·6달</b>형까지 발전(순응도↑)</li>
+    </ul>
+    <div class="box tip">🎙️ <b>CATIE 연구 — "체중증가가 치료를 망친다"</b><br>
+    NIMH(국립정신건강원)가 <b>제약사 펀딩 없이</b> 주도한 대규모 연구. 충격적 결과: <b>~74%가 수개월~18개월 내 투약 중단</b>, 가장 큰 이유가 <b class="key">체중증가</b>. 체중↑ → BMI 25↑ → 인슐린저항성·당뇨·심장질환 → <b>조기사망</b>. 이후 전 세계가 <b>체중관리 프로그램</b>을 도입(간호사 역할↑).</div>
+  </section>
+
+  <section class="card" id="s6" data-search>
+    <h2><span class="num">6</span>⭐ 신경이완제 악성증후군 (NMS)</h2>
     <div class="box warn">
       <span class="label">⚠️ 정신과 응급 (치사율 20~30%)</span>
       발병률 0.2~2.2%, <b>정형(typical)에서 더 흔함</b>. 1~3일에 걸쳐:
@@ -118,55 +182,76 @@
     <ul><li>기타: <b>광선과민증</b>(chlorpromazine·thioridazine → 자외선차단), 경련(clozapine 고용량)</li></ul>
   </section>
 
-  <section class="card" id="s6" data-search>
-    <h2><span class="num">6</span>항우울제 (Antidepressants)</h2>
-    <ul><li>모노아민 가설(세로토닌·NE·도파민). <b>효과 발현 2~3주</b>(수용체 적응)</li></ul>
+  <section class="card" id="s7" data-search>
+    <h2><span class="num">7</span>⭐ 항우울제 (Antidepressants)</h2>
+    <div class="box tip">🎙️ <b>모노아민 가설 → 모노아민 "수용체" 가설(효과가 늦은 이유)</b><br>
+    우울 = 시냅스의 모노아민(세로토닌·NE·도파민) 부족 가설 → 재흡수를 차단하면 바로 늘어난다. <b>그런데 증상은 즉시 좋아지지 않음.</b> 부족할 때 늘어나 있던 <b class="key">수용체 수·민감도가 정상으로 되돌아오는 데 ~4주</b>가 걸리기 때문 → 그래서 <b>효과 발현 2~4주</b>. (이온채널을 쓰는 케타민은 빠름)</div>
     <div class="tbl"><table>
-      <thead><tr><th>계열</th><th>약물</th><th>포인트</th></tr></thead>
+      <thead><tr><th>계열</th><th>약물</th><th>🎙️ 포인트</th></tr></thead>
       <tbody>
-        <tr><td><b>TCA</b>(삼환계)</td><td>amitriptyline·imipramine·clomipramine·nortriptyline</td><td>항콜린·심독성 부작용, 과량 위험</td></tr>
-        <tr><td><b>SSRI</b></td><td>fluoxetine·sertraline·paroxetine·escitalopram·fluvoxamine</td><td>1차 선택, <b>CYP2D6 약물상호작용</b></td></tr>
-        <tr><td><b>SNRI</b></td><td>venlafaxine·duloxetine·milnacipran</td><td>세로토닌+NE 재흡수 차단</td></tr>
-        <tr><td><b>MAOI</b></td><td>비가역적</td><td><b>티라민(치즈) 섭취 시 고혈압성 위기</b>. RIMA는 가역적</td></tr>
-        <tr><td><b>α2 길항제</b></td><td>mirtazapine</td><td>자가수용체 차단 → NE·세로토닌 방출↑</td></tr>
-        <tr><td><b>NDRI</b></td><td>bupropion</td><td>도파민·NE 재흡수 차단(금연 보조)</td></tr>
-        <tr><td><b>케타민/에스케타민</b></td><td>—</td><td><b>NMDA 차단 → glutamate-AMPA 활성화</b> → 빠른 항우울</td></tr>
+        <tr><td><b>TCA</b>(삼환계)</td><td>amitriptyline·imipramine·clomipramine·nortriptyline</td><td>작용기=5HT·NE 재흡수 차단 / 부작용기=M1·H1·α1 + <b class="key">소듐채널 차단 → 심독성·경련</b>. <b>과량복용 시 사망</b> → 자살위험 환자 약 관리 각별 주의</td></tr>
+        <tr><td><b>SSRI</b></td><td>fluoxetine(프로작)·sertraline(졸로프트)·paroxetine·escitalopram·fluvoxamine</td><td>1차 선택, 부작용기 적어 "샤프". <b>CYP2D6 약물상호작용</b> — 2D6 결손자는 약효 안 남(유전자 프로파일)</td></tr>
+        <tr><td><b>SNRI</b></td><td>venlafaxine·duloxetine·milnacipran</td><td>세로토닌+NE 재흡수 차단(더 강력)</td></tr>
+        <tr><td><b>MAOI</b></td><td>비가역적(고전) / RIMA(가역적)</td><td>🎙️ <b>티라민(치즈)-고혈압위기는 과장됨</b>(스틸톤 치즈 외 함량 미미). 실제 시판약은 <b>가역적</b>. SSRI에 밀려 거의 퇴출, <b>이론적으론 중요</b></td></tr>
+        <tr><td><b>α2 자가수용체 길항</b><br>(NaSSA)</td><td><b>mirtazapine</b>(레메론)</td><td>🎯 <b class="key">자가수용체 길항 → 음성되먹임 차단 → NE 방출↑</b>. 세로토닌 뉴런의 α2도 차단 → 세로토닌↑ → 결과적으로 SNRI처럼 둘 다↑. 난치성 우울에 강력 (<b>주관식 후보 ②</b>)</td></tr>
+        <tr><td><b>NDRI</b></td><td>bupropion</td><td>도파민·NE 재흡수 차단. 항우울 효과는 약했으나 🎙️ <b>금연 보조제</b>(니코틴→도파민 보상경로 대체)</td></tr>
+        <tr><td><b>케타민/에스케타민</b><br>(스프라바토)</td><td>비강 분무(S-케타민)</td><td>🎙️ <b>글루타메이트(NMDA) 작용 → glutamate 활성↑ → 빠른 항우울</b>(이온채널이라 즉효). 비강→뇌 직행. 부작용 해리·환청 → 의사 감독·모니터링, 매우 고가(~300만원). 교수님 개인적으론 비추천</td></tr>
       </tbody>
     </table></div>
+    <div class="box tip">🎯 <b>주관식 후보 ② 핵심 정리</b> — "항우울제에서 <b>자가수용체를 길항</b>하면?"<br>
+    자가수용체(α2)는 신경전달물질 방출의 <b>음성되먹임 스위치</b>. 여기에 <b>길항제(mirtazapine)</b>가 붙으면 되먹임이 깨져 <b>NE(와 세로토닌) 방출이 늘어난다</b> → 항우울 효과. (§1 자가수용체 개념과 연결)</div>
   </section>
 
   <section class="card quiz" id="quiz" data-search>
     <h2><span class="num">？</span>오답·헷갈림 노트 <span class="tag">클릭하면 답 공개</span></h2>
 
-    <details><summary>비정형 항정신병약물이 EPS가 적은 이유는?</summary>
-      <div class="ans"><b>5HT2A 차단 → 흑질선조체 도파민 뉴런 탈억제</b>(도파민 방출 회복) → EPS·프로락틴↑ 감소. (SDA = 세로토닌-도파민 길항)</div></details>
+    <details><summary>🎯 (주관식대비) 항우울제에서 자가수용체를 길항하면 어떤 효과가 나타나는가?</summary>
+      <div class="ans"><b>α2 자가수용체는 음성되먹임 스위치</b>다. 여기에 <b>길항제(mirtazapine)</b>가 붙으면 되먹임이 깨져 <b>NE 방출↑</b>, 세로토닌 뉴런의 α2도 차단되어 <b>세로토닌도↑</b> → 결과적으로 둘 다 늘어나 항우울 효과. (NaSSA, 난치성 우울에 강력)</div></details>
 
-    <details><summary>D2 차단이 4개 경로에서 일으키는 결과는?</summary>
-      <div class="ans">중뇌변연계→양성증상 호전 / 중뇌피질→음성증상 악화우려 / 흑질선조체→<b>EPS</b> / 결절누두부→<b>프로락틴↑</b>.</div></details>
+    <details><summary>🎯 (주관식대비) D2 차단이 4개 도파민 경로에서 일으키는 결과와 약물유발 파킨소니즘은?</summary>
+      <div class="ans">중뇌변연계→양성증상 호전 / 중뇌피질→음성증상·인지 악화 / <b>흑질선조체→EPS(약물유발 파킨슨증·급성근긴장증·좌불안석)</b> / 결절누두→<b>프로락틴↑</b>. 흑질선조체에서 D2 차단→<b>ACh 탈억제</b>가 EPS의 직접 기전.</div></details>
 
-    <details><summary>Clozapine 사용 시 반드시 모니터링할 것은?</summary>
-      <div class="ans"><b>무과립구증(agranulocytosis) → 매주 CBC</b>. 최고 효능이지만 부작용도 최고(경련·체중증가·침흘림). 난치성·자살위험·TD에 사용.</div></details>
+    <details><summary>비정형(SDA)이 EPS가 적은 이유는? (교수 강조)</summary>
+      <div class="ans"><b>5HT2A 차단 → 흑질선조체·결절누두 도파민 뉴런 탈억제</b>(세로토닌이 억제하던 도파민이 풀려나옴) → D2 차단분과 평형 → EPS·프로락틴↑ 감소. 중뇌피질에서도 도파민↑ → 음성증상·인지 개선.</div></details>
 
-    <details><summary>QTc 연장 위험이 큰 비정형 약물은?</summary>
-      <div class="ans"><b>Ziprasidone</b>(체중증가는 거의 없음). QTc&gt;500ms는 torsade·돌연사 위험.</div></details>
+    <details><summary>D2 차단의 '탈억제 3기전'을 설명하라.</summary>
+      <div class="ans">① 도파민→프로락틴 억제이므로 D2 차단 시 <b>프로락틴↑</b> ② 도파민→ACh 억제이므로 D2 차단 시 <b>ACh 탈억제→EPS</b> ③ (치료) 세로토닌→도파민 억제이므로 5HT2A 차단 시 <b>도파민 탈억제→EPS↓</b>.</div></details>
+
+    <details><summary>EPS(좌불안석)의 처치는? 왜 그 약을 쓰나?</summary>
+      <div class="ans"><b>항콜린제(anticholinergics)</b>. EPS는 D2 차단으로 ACh가 탈억제되어 쏟아진 것이므로, 항콜린제로 ACh를 띄워내 균형을 되돌린다. 내성이 빨리 생겨 비교적 빨리 사라짐.</div></details>
+
+    <details><summary>Clozapine 사용 시 반드시 모니터링할 것과, 변비가 위험한 이유는?</summary>
+      <div class="ans"><b>무과립구증 → 매주 CBC/ANC(~18주)</b>. 또 M1 차단으로 <b>변비가 심해 일레우스·장절제</b>까지 갈 수 있어 정신과에서 배변을 집요하게 확인. 최고 효능이지만 부작용도 최고 → 난치성·자살위험·TD에 사용.</div></details>
+
+    <details><summary>아리피프라졸을 '골딜락'이라 부르는 이유는?</summary>
+      <div class="ans"><b>도파민 부분효현제</b>라서 도파민이 <b>많은 곳에선 차단제</b>, <b>적은 곳에선 효현제</b>처럼 작용 → "너무 뜨겁지도 차갑지도 않은" 적정 균형. 4경로를 모두 정상화.</div></details>
+
+    <details><summary>항정신병약이 돌연사(QTc/torsades)를 일으키는 기전은?</summary>
+      <div class="ans">약이 <b>지용성+양이온</b>이라 심장 재분극 <b>K⁺ 채널에 편승→K⁺ 배출 차단→QT 연장→torsades/V-tach</b>. 여성은 baseline QT가 길어 위험↑. <b>Ziprasidone</b>이 대표(체중증가는 거의 없음).</div></details>
+
+    <details><summary>CATIE 연구의 충격적 결과와 의미는?</summary>
+      <div class="ans">NIMH가 펀딩 없이 주도. <b>~74%가 투약을 중단</b>했고 가장 큰 이유가 <b>체중증가</b>. 체중↑→인슐린저항성·당뇨·조기사망 → 이후 <b>체중관리 프로그램</b> 도입.</div></details>
+
+    <details><summary>항우울제 효과가 2~4주나 늦게 나타나는 이유는?</summary>
+      <div class="ans">재흡수 차단으로 모노아민은 즉시 늘지만, 부족할 때 늘어나 있던 <b>수용체 수·민감도가 정상화되는 데 ~4주</b>가 걸리기 때문(모노아민 수용체 가설). 그 전에 끊지 않도록 교육 필요.</div></details>
+
+    <details><summary>TCA가 과량복용 시 치명적인 이유는?</summary>
+      <div class="ans">M1·H1·α1 차단 외에 <b>소듐채널을 차단</b> → 심장(부정맥)과 뇌(경련)에 영향 → <b>과량 시 사망</b>. 자살위험 환자에게 한 달 치를 한 번에 먹으면 위험 → 약 관리 당부.</div></details>
+
+    <details><summary>MAOI와 티라민 — 실제로 얼마나 위험한가?</summary>
+      <div class="ans">전통적으로 <b>티라민(치즈·발효식품)→고혈압성 위기</b>로 배우지만 🎙️ <b>실제 함량은 미미해 과장</b>되었고, 시판약은 <b>가역적(RIMA)</b>. SSRI에 밀려 거의 퇴출되었으나 이론적으론 중요.</div></details>
+
+    <details><summary>케타민/에스케타민이 '빠른' 항우울 효과를 내는 이유는?</summary>
+      <div class="ans"><b>글루타메이트(NMDA) 수용체에 작용 → glutamate 활성↑</b>. 모노아민(느린 신경전달)과 달리 <b>이온채널계라 즉효</b>. 비강분무로 뇌에 직행. 단 해리·환청 등으로 모니터링 필요, 고가.</div></details>
 
     <details><summary>NMS의 특징과 처치는?</summary>
       <div class="ans"><b>40℃ 고열·근경직·CPK↑·미오글로빈뇨·자율신경 불안정</b>. 정형에서 더 흔함. <b>약물 즉시 중단 + 도파민효현제·근이완제</b>. 치사율 20~30%.</div></details>
-
-    <details><summary>NMS와 세로토닌증후군 vs EPS — 응급은?</summary>
-      <div class="ans"><b>NMS가 응급</b>(고열+근경직+CPK↑). EPS(파킨슨증·좌불안석·근긴장증)는 항콜린제 등으로 관리.</div></details>
-
-    <details><summary>MAOI 복용 중 피해야 할 음식은?</summary>
-      <div class="ans"><b>티라민 함유 음식(치즈·발효식품)</b> → 고혈압성 위기. (티라민=티로신 분해산물)</div></details>
-
-    <details><summary>항우울제 효과는 언제 나타나나?</summary>
-      <div class="ans"><b>2~3주</b> 후(수용체 적응). 그 전에 중단하지 않도록 교육 필요.</div></details>
 
     <details><summary>Risperidone을 고용량으로 쓰면?</summary>
       <div class="ans"><b>typical처럼 EPS</b>가 나타남. (저용량은 비정형 특성)</div></details>
   </section>
 
-  <footer>중추신경계 약물 II 시험대비 · 장선주 교수(2026.05.27) · 강의안(PDF) 기반 · 학습 보조용</footer>
+  <footer>중추신경계 약물 II 시험대비 · 장선주 교수(2026.05.27) · 🎙️ 강의 전사 기반 · 학습 보조용</footer>
 </div>
 <script src="script.js"></script>
 </body>
